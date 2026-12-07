@@ -11,7 +11,7 @@ and so how many stars an item deserves. Nothing is copied from them; see
 Topics: RA Real Analysis, LA Linear Algebra, TOP Topology, ACML Advanced
 Calculus (several variables, ODEs), MT Measure Theory and probability, CA
 Complex Analysis, FA Functional Analysis, DT Distribution Theory
-(convolution, Fourier), DG Differential Geometry (curves and surfaces).
+(convolution, Fourier), DG Differential Geometry.
 
 ## By book of the series
 
@@ -23,7 +23,8 @@ Complex Analysis, FA Functional Analysis, DT Distribution Theory
 | Advanced Calculus for ML | Schwartz, *Analyse II, calcul différentiel et équations différentielles* |
 | Measure Theory | Briane–Pagès, *Théorie de l'intégration*; Dantzer, *Agrégation, analyse et probabilités*; Gourdon, *Algèbre et probabilités*; Buff–Garnier, *Mathématiques*; *Statistique et probabilités en 30 fiches* |
 | Functional Analysis | El Hage Hassan (normed spaces); Briane–Pagès (Fourier) |
-| Distribution Theory | Briane–Pagès (convolution, Fourier and Laplace transforms) |
+| Distribution Theory | Briane–Pagès (convolution, Fourier and Laplace transforms); Bony, *Cours d'analyse*; Demengel–Demengel, *Mesures et distributions*; Lesfari, *Distributions, analyse de Fourier et transformation de Laplace* |
+| Differential Geometry | Lesfari, *Éléments de géométrie différentielle*; Schwartz, *Analyse II* (submanifolds, forms) |
 | All (what to know by heart) | Rodot–Rombaldi, *Formulaire de maths*; Fredon, *Mathématiques* and *Résumé du cours en fiches MPSI-MP*; David–Mustapha, *Tout le cours en fiches*; the three *L1L2 en 30 fiches*; the *Tout-en-un* MPSI and MP (Deschamps–Moulin et al.; Allano-Chevalier–Oudot) |
 
 ## Formula books and summaries (what to know by heart)
@@ -69,7 +70,7 @@ Complex Analysis, FA Functional Analysis, DT Distribution Theory
 | Mansuy & Mneimné, *Réduction des endomorphismes* | L2–L3 | LA |
 | Ulmer, *Théorie des groupes* | L3 | algebra (outside the series) |
 | El Kacimi Alaoui, *Géométrie euclidienne élémentaire* | L2–L3 | LA, DG |
-| Schwartz, *Analyse II: calcul différentiel et équations différentielles* | L3 | ACML |
+| Schwartz, *Analyse II: calcul différentiel et équations différentielles* | L3 | ACML, DG |
 | El Hage Hassan, *Topologie générale et espaces normés* | L3–M1 | TOP, FA |
 
 ## Advanced (L3–M1, agrégation)
@@ -146,6 +147,16 @@ Complex Analysis, FA Functional Analysis, DT Distribution Theory
 | Ait Ben Hassi, *The Theory of Distributions: Introduction* | DT |
 | Saichev & Woyczyński, *Distributions in the Physical and Engineering Sciences*, Vol. 1 | DT |
 | Warnick, *Fourier Analysis and Theory of Distributions* (Imperial College M3P18 notes) | DT |
+| Pressley, *Elementary Differential Geometry*; Tapp, *Differential Geometry of Curves and Surfaces*; Araújo, *Differential Geometry*; Kobayashi, *Differential Geometry of Curves and Surfaces* | DG (curves, surfaces) |
+| Needham, *Visual Differential Geometry and Forms*; Macdonald, *Vector and Geometric Calculus* | DG |
+| Tu, *An Introduction to Manifolds*; Gross & Meinrenken, *Manifolds, Vector Fields, and Differential Forms*; Lafontaine, *An Introduction to Differential Manifolds*; Gorodski, *Smooth Manifolds* | DG |
+| Spivak, *A Comprehensive Introduction to Differential Geometry*, Vol. 1 (scanned, read by OCR) | DG |
+| Guillemin & Haine, *Differential Forms*; Fortney, *A Visual Introduction to Differential Forms and Calculus on Manifolds*; Edwards, *Advanced Calculus: A Differential Forms Approach* | DG (forms) |
+| Lee, *Introduction to Riemannian Manifolds* | DG |
+| Boumal, *An Introduction to Optimization on Smooth Manifolds*; Absil, Mahony & Sepulchre, *Optimization Algorithms on Matrix Manifolds* | DG (optimisation) |
+| Amari, *Information Geometry and Its Applications* | DG (information geometry) |
+| Barfoot, *State Estimation for Robotics*; Solà, Deray & Atchuthan, *A micro Lie theory for state estimation in robotics* | DG (Lie groups, estimation) |
+| *A Mathematical Introduction to General Relativity*, Chapter 1 | DG |
 
 ## Further French texts used so far
 
@@ -161,6 +172,7 @@ Complex Analysis, FA Functional Analysis, DT Distribution Theory
 | Golse, *Distributions, analyse de Fourier, EDP* (École polytechnique notes) | DT |
 | Hulin, *Théorie des distributions, analyse de Fourier* (Paris-Saclay M1 notes) | DT |
 | Boumaza, *Théorie des distributions* (Sup Galilée MACS notes) | DT |
+| Lesfari, *Éléments de géométrie différentielle* (no usable text layer, read by OCR) | DG |
 
 ## Calibration done
 
@@ -325,3 +337,36 @@ sample.
   proof (chapter 9): the Malgrange–Ehrenpreis theorem (every
   constant-coefficient operator has a fundamental solution). Rarer: trace theorems and the Poincaré inequality in several
   variables (40% of the Sobolev texts), Rellich's theorem and Lax–Milgram.
+
+**Differential Geometry** (December 2026), with `tools/standard_terms.py
+differential_geometry` and `tools/terms/differential_geometry.py`, in five
+domains: curves and surfaces (9 texts: the four curves-and-surfaces books,
+Needham, Macdonald, Lee, Barfoot and the Licence 2 tout-en-un), manifolds
+and forms (13 texts, 2 French: Lesfari and Schwartz's *Analyse II*), Lie
+groups (10 texts), Riemannian geometry (12 texts) and applications (6
+texts, of which only Amari treats information geometry and only Barfoot
+and Solà estimation on groups, a small sample).
+
+- Named in three quarters of the texts or more, 3 stars: smooth
+  manifolds, charts and atlases, tangent spaces, vector fields and flows,
+  partitions of unity, Lie groups, their Lie algebras and exponential
+  map, the Frenet frame and the curvature of curves, arc length,
+  submanifolds, pull-backs, embeddings, covectors, principal, Gaussian
+  and mean curvatures, the second fundamental form, the Gauss map,
+  Gauss--Bonnet, Riemannian metrics and the Riemannian exponential map.
+  Raised from 2 to 3: the tangent bundle (85%), the interior product
+  (85%) and the quaternions (80%); raised from 1 to 2: Whitney's
+  embedding theorem (69%, quoted).
+- Lowered from 3 to 2: Rodrigues' formula and its proof (10%), Cartan's
+  formula (23%) and the Fréchet mean (no text names it apart from the
+  book's sources on optimisation).
+- Kept at 3 although the count is low, because the book builds on them
+  and the counts miss formulas stated without a name: the curvature
+  formula of curves, complete vector fields, the symmetries of the
+  curvature tensor, the Gauss equation for submanifolds, and the cores of
+  the applied chapters (Fisher metric, exponential families, dually flat
+  structures, concentrated Gaussians on groups), which the series'
+  machine-learning and robotics threads need.
+- Standard but only in an exercise of the book: minimal surfaces
+  (catenoid and helicoid, 67% of the curves-and-surfaces texts). Rarer
+  and not in the book: Jacobi fields beyond the quoted equation (17%).

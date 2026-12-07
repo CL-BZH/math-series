@@ -18,7 +18,7 @@ by the author).
 | 6 | Complex Analysis | [complex-analysis](https://github.com/CL-BZH/complex-analysis) | Topology, Measure Theory | drafted | drafted |
 | 7 | Functional Analysis | [functional-analysis](https://github.com/CL-BZH/functional-analysis) | Topology, Measure Theory | drafted, independently checked | drafted |
 | 8 | Distribution Theory | [distribution-theory](https://github.com/CL-BZH/distribution-theory) | Measure Theory | drafted | drafted |
-| 9 | Differential Geometry | [differential-geometry](https://github.com/CL-BZH/differential-geometry) | Topology, Linear Algebra (analysis in R^n from Advanced Calculus and Measure Theory) | drafted | planned |
+| 9 | Differential Geometry | [differential-geometry](https://github.com/CL-BZH/differential-geometry) | Topology, Linear Algebra (analysis in R^n from Advanced Calculus and Measure Theory) | drafted | drafted |
 
 ```mermaid
 graph LR
@@ -43,7 +43,7 @@ Dashed arrows: only a few analysis results, quoted in an appendix.
 ## Next
 
 - Essentials: Measure Theory, Topology, Functional Analysis, Complex
-  Analysis and Distribution Theory are drafted and calibrated; next
-  Differential Geometry, then Real Analysis, Linear Algebra and Advanced
+  Analysis, Distribution Theory and Differential Geometry are drafted and
+  calibrated; next Real Analysis, then Linear Algebra and Advanced
   Calculus, with the same template.
 - Books: probability is the candidate for the next book.
