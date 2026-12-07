@@ -89,13 +89,13 @@ Complex Analysis, FA Functional Analysis, DT Distribution Theory
 | Text | Topics |
 |------|--------|
 | Axler, *Measure, Integration & Real Analysis* | MT, FA |
-| Torres & Ziemer, *Modern Real Analysis* | MT |
-| Heil, *Introduction to Real Analysis* | MT |
+| Torres & Ziemer, *Modern Real Analysis* | MT, DT |
+| Heil, *Introduction to Real Analysis* | MT, DT (Fourier) |
 | Stein & Shakarchi, *Real Analysis* (Princeton Lectures III) | MT |
 | Jacob & Evans, *A Course in Analysis*, Vol. III | MT, CA |
 | Garling, *A Course in Mathematical Analysis*, Vol. 3 | MT, CA |
-| Amann & Escher, *Analysis III* | MT |
-| Godement, *Analysis IV* | MT, FA |
+| Amann & Escher, *Analysis III* | MT, DT |
+| Godement, *Analysis IV* | MT, FA, DT |
 | Tao, *Analysis II* (last chapters) | MT |
 | Duistermaat & Kolk, *Multidimensional Real Analysis II* (no σ-algebras; not counted for MT) | ACML |
 | Apostol, *Mathematical Analysis* (scanned, no text) | RA, MT |
@@ -119,23 +119,23 @@ Complex Analysis, FA Functional Analysis, DT Distribution Theory
 | Saveliev, *Topology Illustrated* | Top |
 | Alabiso & Weiss, *A Primer on Hilbert Space Theory* | Top, FA |
 | Rudin, *Principles of Mathematical Analysis* | RA, Top |
-| Sasane, *A Friendly Approach to Functional Analysis*; Sasane, *Optimisation in Function Spaces* (LSE MA305 notes) | FA |
+| Sasane, *A Friendly Approach to Functional Analysis*; Sasane, *Optimisation in Function Spaces* (LSE MA305 notes) | FA; the first also DT |
 | Bowers & Kalton, *An Introductory Course in Functional Analysis* | FA |
-| Jacob & Evans, *A Course in Analysis*, Vol. V | FA |
-| Melrose, *Functional Analysis* (MIT lecture notes) | FA |
-| Suzuki, *Kernel Methods for Machine Learning*; Shawe-Taylor & Cristianini, *Kernel Methods for Pattern Analysis*; Kung, *Kernel Methods and Machine Learning* | FA (kernels) |
+| Jacob & Evans, *A Course in Analysis*, Vol. V | FA, DT |
+| Melrose, *Functional Analysis* (MIT lecture notes) | FA, DT (Sobolev) |
+| Suzuki, *Kernel Methods for Machine Learning*; Shawe-Taylor & Cristianini, *Kernel Methods for Pattern Analysis*; Kung, *Kernel Methods and Machine Learning* | FA, DT (kernels) |
 | Tao, *Analysis II* (metric and topological spaces) | Top |
 | Amann & Escher, *Analysis I* and *II* | RA, Top; II also CA |
 | Sasane & Sasane, *A Friendly Approach to Complex Analysis* | CA |
 | Stewart & Tall, *Complex Analysis* | CA |
-| Stein & Shakarchi, *Complex Analysis* (Princeton Lectures II, in the four-volume set) | CA |
+| Stein & Shakarchi, *Princeton Lectures in Analysis* I–IV (one file): *Complex Analysis* (II) for CA, *Fourier Analysis* (I) and *Functional Analysis* (IV) for DT | CA, DT |
 | Needham, *Visual Complex Analysis* (scanned, read by OCR) | CA |
 | Eiderman, *An Introduction to Complex Analysis and the Laplace Transform* | CA |
 | Zill & Shanahan, *A First Course in Complex Analysis with Applications* | CA |
 | Howie, *Complex Analysis* | CA |
 | Murphy, *Complex Analysis: A Self-Study Guide* | CA |
 | Krantz, *A Guide to Complex Variables* | CA |
-| Godement, *Analysis II* and *III* (holomorphic functions, Riemann surfaces) | CA |
+| Godement, *Analysis II* and *III* (holomorphic functions, Riemann surfaces; Fourier series and integrals) | CA, DT (Fourier) |
 | Abbott, *Understanding Analysis*; Sohrab, *Basic Real Analysis* | RA, Top |
 
 ## Further French texts used so far
@@ -278,3 +278,33 @@ Briane–Pagès), a small sample.
   theorems (mentioned in a remark), Runge's theorem and the Joukowski map
   (an exercise); Jensen's formula, Harnack's inequality (an exercise),
   Phragmén–Lindelöf and Hadamard's factorisation are rarer.
+
+**Distribution Theory** (December 2026), with `tools/standard_terms.py
+distribution_theory` and `tools/terms/distribution_theory.py`, in four
+domains. None of the uploaded texts is a book on distributions; those
+that treat them do so in a chapter, so the sample is small and mostly
+English. Distributions: 7 English texts (Jacob–Evans V, Sasane's
+*Functional Analysis*, Amann–Escher III, Godement II and IV, Stein–Shakarchi,
+Torres–Ziemer), no French text. Fourier analysis: 10 texts (7 English, and
+Briane–Pagès, Colmez, Candelpergher). Sobolev spaces: 3 texts (Jacob–Evans
+V, Melrose, Torres–Ziemer). Kernels: the 3 kernel texts.
+
+- Named in nearly all the texts of their domain, 3 stars: distributions,
+  the Dirac distribution, convolution, test functions and partitions of
+  unity, the derivative of a distribution and the jump formula,
+  Banach–Steinhaus, the Fourier transform on $L^1$, inversion,
+  Plancherel, the Schwartz space, Fourier series, the wave equation,
+  Sobolev spaces and the Sobolev embedding, reproducing kernel Hilbert
+  spaces and kernel ridge regression.
+- Lowered from 3 to 2, named in less than a fifth of the texts:
+  Sokhotski–Plemelj (and its proof), d'Alembert–Kirchhoff with Huygens'
+  principle, the initial value problems of the Laplace chapter (Duhamel's
+  principle) and the forced oscillator.
+- Kept at 3 although the count is low, because the book builds on them
+  and the texts give distributions only a chapter: the support and the
+  distributions supported at a point, cut-off functions, multiplication
+  by smooth functions, division by x, convergence of distributions,
+  density of test functions, compactly supported distributions, and the
+  Fourier transform of tempered distributions.
+- Not in the book: Malgrange–Ehrenpreis (one text), Lax–Milgram, Rellich's
+  compactness theorem and trace theorems (one Sobolev text or none).
