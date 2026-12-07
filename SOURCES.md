@@ -100,8 +100,9 @@ Dantzer, Gourdon, Colmez, Rohart, Tout-en-un MP and Escofier
   on them (conditional expectation, uniqueness of measures, martingales).
 - Martingales and conditional expectation are absent from these books
   (they stop before graduate probability); their stars follow the book.
-- Standard in these books but not in the Measure Theory book: continuity
-  of integrals depending on a parameter, the change of variables formula
-  in $\mathbf R^n$ (polar coordinates), the Gamma function, generating
-  functions of integer-valued variables, Stirling's formula. Candidates to
-  add to the book (or, for Stirling, to Real Analysis).
+- Standard in these books but missing from the Measure Theory book, now
+  added to it: continuity of integrals depending on a parameter (with the
+  Gamma function as example), Lebesgue measure under linear maps and the
+  change of variables formula in $\mathbf R^n$ with polar coordinates,
+  and generating functions. Stirling's formula and the Gamma function are
+  in Real Analysis, Chapter 13.
