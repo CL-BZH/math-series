@@ -11,9 +11,11 @@ the book does not state it, regular expression).
 """
 
 DOMAINS = {
-    "measure": (r"measurable (functions?|sets?)|fonctions? mesurables?|"
-                r"(ensembles?|parties?) mesurables?", 40),
+    "measure": (r"measurable|mesurable", 100),
     "probability": (r"random variables?|variables? al[ée]atoires?", 30),
+    # graduate probability: limit theorems, conditioning, martingales
+    "graduate": (r"martingales?|conditional expectation|"
+                 r"esp[ée]rances? conditionnelles?|strong law|loi forte", 15),
 }
 
 TERMS = [
@@ -53,30 +55,30 @@ TERMS = [
      r"markov.s inequality|in[ée]galit[ée] de markov"),
     ("probability", "Chebyshev inequality", "expectation:prop:chebyshev",
      r"chebyshev|tchebychev|bienaym"),
-    ("probability", "Borel-Cantelli", "probability-spaces:thm:borel-cantelli",
+    ("graduate", "Borel-Cantelli", "probability-spaces:thm:borel-cantelli",
      r"borel[- ]cantelli"),
-    ("probability", "Kolmogorov 0-1 law", "probability-spaces:thm:zero-one",
-     r"zero[- ]one law|0[- ]1 law|loi du (z[ée]ro[- ]un|0[- ]1)"),
+    ("graduate", "Kolmogorov 0-1 law", "probability-spaces:thm:zero-one",
+     r"zero[-–]one law|0[-–]1 law|loi du (z[ée]ro[-–]un|0[-–]1)|loi 0[-–]1"),
     ("probability", "Weak law of large numbers", "limit-theorems:thm:weak",
      r"weak law of large|loi faible des grands"),
-    ("probability", "Strong law of large numbers", "limit-theorems:thm:strong",
+    ("graduate", "Strong law of large numbers", "limit-theorems:thm:strong",
      r"strong law of large|loi forte des grands"),
-    ("probability", "Central limit theorem", "limit-theorems:thm:clt",
+    ("graduate", "Central limit theorem", "limit-theorems:thm:clt",
      r"central limit|central[- ]limite|limite centrale"),
-    ("probability", "Levy continuity theorem", "limit-theorems:thm:levy",
-     r"l[ée]vy.s continuity|continuity theorem of l[ée]vy|"
+    ("graduate", "Levy continuity theorem", "limit-theorems:thm:levy",
+     r"l[ée]vy.s continuity|continuity theorem|"
      r"th[ée]or[èe]me de (continuit[ée] de )?l[ée]vy"),
     ("probability", "Characteristic function (probability)", "expectation:def:cf",
      r"characteristic function of (a|the|x)|fonction caract[ée]ristique d"),
     ("measure", "Convolution", "expectation:thm:independent", r"convol"),
-    ("measure", "Scheffe lemma", "convergence:prop:scheffe", r"scheff"),
-    ("measure", "Uniform integrability", "convergence:def:ui",
+    ("graduate", "Scheffe lemma", "convergence:prop:scheffe", r"scheff"),
+    ("graduate", "Uniform integrability", "convergence:def:ui",
      r"uniformly integrable|uniform integrability|"
      r"uniform[ée]ment int[ée]grable|[ée]qui-?int[ée]grab"),
     ("measure", "Convergence in measure / probability", "convergence:def:modes",
      r"convergence in measure|convergence in probability|"
      r"convergence en mesure|convergence en probabilit"),
-    ("probability", "Convergence in law / distribution", "limit-theorems:def:distribution",
+    ("graduate", "Convergence in law / distribution", "limit-theorems:def:distribution",
      r"convergence in (law|distribution)|convergence en loi"),
     ("measure", "Continuity of parameter integrals", "integral:thm:continuity",
      r"depending on a parameter|int[ée]grales? [àa] param[èe]tre|"
@@ -91,10 +93,10 @@ TERMS = [
      r"riemann[- ]lebesgue"),
     ("measure", "Lebesgue criterion for Riemann integrability", "riemann-lebesgue:thm:criterion",
      r"lebesgue.s criterion|crit[èe]re de lebesgue"),
-    ("probability", "Conditional expectation", "conditional-expectation:def:ce",
+    ("graduate", "Conditional expectation", "conditional-expectation:def:ce",
      r"conditional expectation|esp[ée]rance conditionnelle"),
-    ("probability", "Martingale", "martingales:def:martingale", r"martingale"),
-    ("probability", "Optional stopping", "martingales:thm:optional",
+    ("graduate", "Martingale", "martingales:def:martingale", r"martingale"),
+    ("graduate", "Optional stopping", "martingales:thm:optional",
      r"optional (stopping|sampling)|th[ée]or[èe]me d.arr[êe]t"),
     ("measure", "Regularity of measures", "outer-measure:prop:outer-regular",
      r"outer regular|inner regular|regular measure|"
@@ -119,9 +121,9 @@ TERMS = [
      r"orthogonal projection|projection orthogonale"),
     ("measure", "Dual of L^p", "lp:thm:duality",
      r"dual of l\^?\s?p|dual de l\^?\s?p"),
-    ("probability", "Kolmogorov extension", "probability-spaces:thm:kolmogorov",
+    ("graduate", "Kolmogorov extension", "probability-spaces:thm:kolmogorov",
      r"kolmogorov.s extension|extension theorem of kolmogorov|"
      r"th[ée]or[èe]me (d.extension|de prolongement) de kolmogorov"),
-    ("probability", "Doob inequalities / martingale convergence", "martingales:thm:convergence",
+    ("graduate", "Doob inequalities / martingale convergence", "martingales:thm:convergence",
      r"doob|upcrossing|martingale convergence"),
 ]

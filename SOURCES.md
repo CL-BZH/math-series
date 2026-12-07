@@ -99,34 +99,52 @@ Complex Analysis, FA Functional Analysis, DT Distribution Theory
 | Tao, *Analysis II* (last chapters) | MT |
 | Duistermaat & Kolk, *Multidimensional Real Analysis II* (no σ-algebras; not counted for MT) | ACML |
 | Apostol, *Mathematical Analysis* (scanned, no text) | RA, MT |
+| Tao, *An Introduction to Measure Theory* | MT |
+| Capiński & Kopp, *Measure, Integral and Probability* | MT |
+| Schilling, *Measures, Integrals and Martingales* | MT |
+| Billingsley, *Probability and Measure* | MT (probability) |
+| Durrett, *Probability: Theory and Examples* | MT (probability) |
+| Grimmett & Stirzaker, *Probability and Random Processes* | MT (probability) |
+
+## Further French texts used so far
+
+| Text | Topics |
+|------|--------|
+| Ouvrard, *Probabilités 1* (Licence) and *Probabilités 2* (Master, agrégation), scanned and read by OCR | MT (probability) |
+| Bacquelin, *Probabilités en prépas scientifiques* | MT (elementary probability) |
+| Schwartz, *Analyse, tome 4: applications à la théorie de la mesure* | MT, ACML |
+| Candelpergher, *Calcul intégral* | MT |
 
 ## Calibration done
 
 **Measure Theory** (December 2026), with `tools/standard_terms.py
-measure_theory` and `tools/terms/measure_theory.py`. Results of measure and
-integration are compared with the 13 texts that treat measurable functions
-(9 English, 4 French: Briane–Pagès, Colmez, Ramis L3, Candelpergher);
-results of probability with the 16 texts that treat random variables (15
-French, mostly prépa level, and Axler).
+measure_theory` and `tools/terms/measure_theory.py`, in three domains:
+measure and integration (the 19 texts that use measurability throughout:
+14 English, 5 French), elementary probability (24 texts that use random
+variables, mostly prépa and Licence), and graduate probability (6 texts on
+limit theorems, conditioning and martingales: Billingsley, Capiński & Kopp,
+Durrett, Grimmett & Stirzaker, Schilling, Ouvrard 2).
 
-- Named in at least three quarters of the measure texts, 3 stars:
-  monotone and dominated convergence, Fatou, Fubini–Tonelli, convolution,
-  Hölder–Minkowski, distribution functions, Egorov (raised from 2), the
-  Cantor set (raised from 2). Carathéodory's extension theorem, named in
-  62%, is back at 3 stars (a first, French-only calibration had lowered
-  it); Lusin, 62%, rises from 1 to 2; Steinhaus's theorem (an exercise),
-  54%, gets 2 stars.
-- Named in a quarter or less: uniform integrability, Riesz–Fischer (often
-  stated as "$L^p$ is complete", which the count misses), regularity of
-  measures, differentiation and continuity under the integral sign (both
-  standard in the French prépa programme, under the name of integrals
-  depending on a parameter). They keep 3 stars because the book builds
-  on them.
-- Probability: the probability texts are elementary (prépa, Licence), so
-  they confirm Markov, Bienaymé–Chebyshev, generating functions and the
-  weak law, but say nothing about martingales, conditional expectation,
-  the strong law or Lévy's theorem, whose stars follow the book. Graduate
-  probability textbooks are needed to calibrate them.
+- Measure and integration, named in at least two thirds of the texts, 3
+  stars: monotone and dominated convergence, Fatou, Fubini–Tonelli,
+  convolution, Hölder–Minkowski, distribution functions, product measure,
+  Egorov (raised from 2), the Cantor set (raised from 2). Carathéodory's
+  extension theorem (63%) keeps 3 stars (a first, French-only calibration
+  had lowered it); Lusin (53%) rises from 1 to 2; Steinhaus's theorem (an
+  exercise, 53%) gets 2 stars.
+- Graduate probability: the strong law, conditional expectation,
+  martingales, Doob's convergence theorem and inequalities (all six
+  texts), optional stopping, Lévy's continuity theorem and uniform
+  integrability (five), the central limit theorem and Borel–Cantelli
+  (four) confirm their 3 stars; the zero–one law (three) and Kolmogorov's
+  extension theorem (one) keep 2.
+- Elementary probability: Markov, Bienaymé–Chebyshev, generating functions
+  and the weak law are standard (3 stars).
+- Named in few measure texts but kept at 3 stars: integrals depending on a
+  parameter (continuity, differentiation) and the Gaussian integral, which
+  are standard in the prépa programme; Riesz–Fischer and Lebesgue's
+  criterion, usually stated without the name ("$L^p$ is complete",
+  "Riemann integrable if and only if..."), which the count misses.
 - Standard but missing from the book before this calibration, now added:
   continuity of integrals depending on a parameter (with the Gamma
   function), Lebesgue measure under linear maps, the change of variables
