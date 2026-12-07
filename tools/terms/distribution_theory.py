@@ -13,7 +13,7 @@ is (domain, name, label of the result in the Distribution Theory book or
 
 DOMAINS = {
     "distributions": (r"tempered distributions?|distributions? temp[ée]r[ée]es?|"
-                      r"test functions?|fonctions?[- ]tests?|"
+                      r"test(ing)? functions?|fonctions?[- ]tests?|"
                       r"schwartz space|espace de schwartz", 10),
     "fourier": (r"fourier transforms?|transform[ée]e?s? de fourier", 40),
     "sobolev": (r"sobolev", 20),
@@ -46,7 +46,7 @@ TERMS = [
     ("distributions", "Principal value p.v. 1/x", "distributions:def:pv",
      r"principal value|valeur principale|\bp\.\s?v\."),
     ("distributions", "Finite part (Hadamard)", "distributions:def:fp",
-     r"finite part|partie finie|\bpf\b|\bf\.\s?p\."),
+     r"finite part|partie finie|\bpf\s?\(|\bf\.\s?p\."),
     ("distributions", "Positive distributions are measures", "distributions:thm:positive",
      r"positive distributions?|distributions? positives?"),
     ("distributions", "Derivative of a distribution", "derivatives:def:derivative",
@@ -91,14 +91,16 @@ TERMS = [
      r"convolution of (two )?distributions|convol[ée]e? de (deux )?distributions|"
      r"convolution"),
     ("distributions", "Density of test functions in D'", "convolution:thm:regularisation",
-     r"dense in \s?d\s?[′']|densit[ée] de .{0,30}dans d\s?[′']"),
+     r"dense in \s?d\s?[′']|dense dans \s?d\s?[′']|densit[ée] de .{0,30}dans "
+     r"d\s?[′']|dense in (the space of )?distributions"),
     ("distributions", "Structure theorem (locally a derivative)", "convolution:thm:structure",
      r"structure theorem|th[ée]or[èe]me de structure"),
     ("distributions", "Fundamental solution", "fundamental-solutions:def:fundamental",
      r"fundamental solutions?|solutions? [ée]l[ée]mentaires?|green['’]?s function"),
     ("distributions", "Fundamental solution of the Laplacian", "fundamental-solutions:thm:laplace",
      r"1\s?/\s?\(?4\s?π\s?\|?\s?x|newton(ian)? potential|potentiel newtonien|"
-     r"fundamental solution of the laplac"),
+     r"fundamental solution (of|for) the laplac|solution [ée]l[ée]mentaire du "
+     r"laplacien"),
     ("distributions", "Hypoellipticity / Weyl's lemma", "fundamental-solutions:thm:hypoelliptic",
      r"hypoellipti|weyl['’]?s lemma|lemme de weyl"),
     ("distributions", "Malgrange-Ehrenpreis", "",
@@ -142,7 +144,7 @@ TERMS = [
     ("fourier", "Poisson summation formula", "periodic:thm:poisson",
      r"poisson summation|formule sommatoire de poisson|formule de poisson"),
     ("fourier", "Dirac comb", "periodic:ex:comb",
-     r"dirac comb|peigne de dirac|\bcomb\b|\bш\b"),
+     r"dirac comb|peigne de dirac|\bcombs?\b|\bpeignes?\b|\bш\b"),
     ("fourier", "Heat equation by Fourier", "pde-fourier:thm:heat",
      r"heat (equation|kernel)|[ée]quation de la chaleur|noyau de la chaleur"),
     ("fourier", "Wave equation / Kirchhoff / d'Alembert", "pde-fourier:thm:wave",

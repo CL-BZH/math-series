@@ -137,6 +137,15 @@ Complex Analysis, FA Functional Analysis, DT Distribution Theory
 | Krantz, *A Guide to Complex Variables* | CA |
 | Godement, *Analysis II* and *III* (holomorphic functions, Riemann surfaces; Fourier series and integrals) | CA, DT (Fourier) |
 | Abbott, *Understanding Analysis*; Sohrab, *Basic Real Analysis* | RA, Top |
+| Strichartz, *A Guide to Distribution Theory and Fourier Transforms* (scanned, read by OCR) | DT |
+| Duistermaat & Kolk, *Distributions: Theory and Applications* | DT |
+| van Dijk, *Distribution Theory: Convolution, Fourier Transform, and Laplace Transform* | DT |
+| Zemanian, *Distribution Theory and Transform Analysis* | DT |
+| Mitrea, *Distributions, Partial Differential Equations, and Harmonic Analysis* | DT |
+| Georgiev, *Theory of Distributions* | DT |
+| Ait Ben Hassi, *The Theory of Distributions: Introduction* | DT |
+| Saichev & Woyczyński, *Distributions in the Physical and Engineering Sciences*, Vol. 1 | DT |
+| Warnick, *Fourier Analysis and Theory of Distributions* (Imperial College M3P18 notes) | DT |
 
 ## Further French texts used so far
 
@@ -146,6 +155,12 @@ Complex Analysis, FA Functional Analysis, DT Distribution Theory
 | Bacquelin, *Probabilités en prépas scientifiques* | MT (elementary probability) |
 | Schwartz, *Analyse, tome 4: applications à la théorie de la mesure* | MT, ACML |
 | Candelpergher, *Calcul intégral* | MT, CA |
+| Bony, *Cours d'analyse: théorie des distributions et analyse de Fourier* (poor text layer, read by OCR) | DT |
+| Demengel & Demengel, *Mesures et distributions* | DT |
+| Lesfari, *Distributions, analyse de Fourier et transformation de Laplace* | DT |
+| Golse, *Distributions, analyse de Fourier, EDP* (École polytechnique notes) | DT |
+| Hulin, *Théorie des distributions, analyse de Fourier* (Paris-Saclay M1 notes) | DT |
+| Boumaza, *Théorie des distributions* (Sup Galilée MACS notes) | DT |
 
 ## Calibration done
 
@@ -281,30 +296,32 @@ Briane–Pagès), a small sample.
 
 **Distribution Theory** (December 2026), with `tools/standard_terms.py
 distribution_theory` and `tools/terms/distribution_theory.py`, in four
-domains. None of the uploaded texts is a book on distributions; those
-that treat them do so in a chapter, so the sample is small and mostly
-English. Distributions: 7 English texts (Jacob–Evans V, Sasane's
-*Functional Analysis*, Amann–Escher III, Godement II and IV, Stein–Shakarchi,
-Torres–Ziemer), no French text. Fourier analysis: 10 texts (7 English, and
-Briane–Pagès, Colmez, Candelpergher). Sobolev spaces: 3 texts (Jacob–Evans
-V, Melrose, Torres–Ziemer). Kernels: the 3 kernel texts.
+domains. Distributions: 22 texts (16 English, 6 French), the fifteen books
+and lecture notes on distributions listed above together with the
+analysis texts that give them a chapter (Jacob–Evans V, Sasane's
+*Functional Analysis*, Amann–Escher III, Godement II and IV,
+Stein–Shakarchi, Torres–Ziemer). Fourier analysis: 22 texts (15 English, 7
+French). Sobolev spaces: 10 texts. Kernels: the 3 kernel texts, a small
+sample.
 
-- Named in nearly all the texts of their domain, 3 stars: distributions,
-  the Dirac distribution, convolution, test functions and partitions of
-  unity, the derivative of a distribution and the jump formula,
-  Banach–Steinhaus, the Fourier transform on $L^1$, inversion,
-  Plancherel, the Schwartz space, Fourier series, the wave equation,
-  Sobolev spaces and the Sobolev embedding, reproducing kernel Hilbert
-  spaces and kernel ridge regression.
+- Named in three quarters of the texts or more, 3 stars: distributions,
+  the Dirac distribution, test functions, partitions of unity, the
+  derivative of a distribution, $H'=\delta$, fundamental solutions,
+  convolution, the Fourier transform on $L^1$, inversion, Plancherel, the
+  Schwartz space, Fourier series, the wave equation, Sobolev spaces,
+  reproducing kernel Hilbert spaces and kernel ridge regression. Raised
+  from 2 to 3: the order of a distribution (73%) and the finite part
+  (64%, with its definition).
 - Lowered from 3 to 2, named in less than a fifth of the texts:
   Sokhotski–Plemelj (and its proof), d'Alembert–Kirchhoff with Huygens'
   principle, the initial value problems of the Laplace chapter (Duhamel's
-  principle) and the forced oscillator.
-- Kept at 3 although the count is low, because the book builds on them
-  and the texts give distributions only a chapter: the support and the
-  distributions supported at a point, cut-off functions, multiplication
-  by smooth functions, division by x, convergence of distributions,
-  density of test functions, compactly supported distributions, and the
-  Fourier transform of tempered distributions.
-- Not in the book: Malgrange–Ehrenpreis (one text), Lax–Milgram, Rellich's
-  compactness theorem and trace theorems (one Sobolev text or none).
+  principle) and the forced oscillator; and, at 23%, the sampling theorem.
+- Kept at 3 although the count is low, because the texts state them by a
+  formula rather than a name, which the count misses, and the book builds
+  on them: distributions supported at a point, division by x, a zero
+  derivative giving a constant, the density of test functions, the bump
+  function and the du Bois-Reymond lemma.
+- Named in 45% of the texts and only mentioned in the book, without
+  proof (chapter 9): the Malgrange–Ehrenpreis theorem (every
+  constant-coefficient operator has a fundamental solution). Rarer: trace theorems and the Poincaré inequality in several
+  variables (40% of the Sobolev texts), Rellich's theorem and Lax–Milgram.
