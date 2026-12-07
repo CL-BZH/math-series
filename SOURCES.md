@@ -119,6 +119,11 @@ Complex Analysis, FA Functional Analysis, DT Distribution Theory
 | Saveliev, *Topology Illustrated* | Top |
 | Alabiso & Weiss, *A Primer on Hilbert Space Theory* | Top, FA |
 | Rudin, *Principles of Mathematical Analysis* | RA, Top |
+| Sasane, *A Friendly Approach to Functional Analysis*; Sasane, *Optimisation in Function Spaces* (LSE MA305 notes) | FA |
+| Bowers & Kalton, *An Introductory Course in Functional Analysis* | FA |
+| Jacob & Evans, *A Course in Analysis*, Vol. V | FA |
+| Melrose, *Functional Analysis* (MIT lecture notes) | FA |
+| Suzuki, *Kernel Methods for Machine Learning*; Shawe-Taylor & Cristianini, *Kernel Methods for Pattern Analysis*; Kung, *Kernel Methods and Machine Learning* | FA (kernels) |
 | Tao, *Analysis II* (metric and topological spaces) | Top |
 | Amann & Escher, *Analysis I* and *II* | RA, Top |
 | Abbott, *Understanding Analysis*; Sohrab, *Basic Real Analysis* | RA, Top |
@@ -197,4 +202,39 @@ in their own right: 10 English, El Hage Hassan and Colmez).
 - Not in the book and standard in neither domain: the Stone–Čech
   compactification, paracompactness and the fundamental group (a quarter
   to a third of the general texts, mostly graduate).
+
+**Functional Analysis** (December 2026), with `tools/standard_terms.py
+functional_analysis` and `tools/terms/functional_analysis.py`, in four
+domains: functional analysis proper (19 texts that state Hahn–Banach, the
+uniform boundedness principle, the open mapping or the closed graph
+theorem: 14 English, 5 French), Hilbert spaces (22 texts treating Hilbert
+or pre-Hilbert spaces at length, half of them French prépa and Licence
+courses), kernels (3 texts) and the calculus of variations and control
+(5 texts). The last two are small samples; the book is oriented towards
+machine learning, so its own use of a result counts more there.
+
+- Confirmed at 3 stars (named in more than half of their texts): $\ell^p$
+  and $c_0$, separability, Hölder–Minkowski, the series criterion,
+  quotients, the operator norm, the open mapping, uniform boundedness and
+  closed graph theorems, duals of $\ell^p$, reflexivity, adjoints,
+  orthogonal projections, Cauchy–Schwarz and the parallelogram law,
+  Parseval and Bessel, orthonormal bases, self-adjoint operators, distributions;
+  positive definite kernels, the standard kernels and kernel ridge
+  regression. Raised to 3: Gram–Schmidt (50%) and Mercer's theorem (all
+  kernel texts).
+- Lowered from 3 to 2, named in at most a quarter of the texts: the
+  weak* topology and Banach–Alaoglu, the spectral radius formula, the
+  point and approximate point spectra, the closed range theorem,
+  Sturm–Liouville, Green's functions and the Poincaré inequality,
+  Eckart–Young, and the pseudoinverse.
+- Kept at 3 although few texts name them, because the book builds on them
+  or the series' machine-learning thread needs them: separation of convex
+  sets, the projection onto a closed convex set, the existence of
+  minimisers in reflexive spaces, Lax–Milgram, the singular value
+  decomposition, Tikhonov regularisation, the Fréchet derivative, gradient
+  descent, Pontryagin's conditions, Kalman's criterion and the
+  linear–quadratic regulator.
+- Standard in the kernel texts and stated in the book without a numbered
+  result, now with a box: support vector machines (2 stars) and principal
+  components with kernel PCA (3 stars).
 
