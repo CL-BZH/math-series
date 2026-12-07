@@ -15,9 +15,12 @@ This repository holds:
   volumes of all the books after a map of the series;
 - `template/`: the LaTeX layout shared by all Essentials volumes, and the
   writing rules;
+- [`SOURCES.md`](SOURCES.md): the reference texts used to calibrate the
+  stars, by book of the series;
 - `tools/`: `citations.py`, which proposes star ratings from how often each
-  result is cited in a book and its solutions, and `assemble.py`, which
-  fetches the published volumes for the all-in-one.
+  result is cited in a book and its solutions, `standard_terms.py`, which
+  counts how many reference texts name each standard result, and
+  `assemble.py`, which fetches the published volumes for the all-in-one.
 
 Each book publishes its own Essentials volume
 (`<Title>_Essentials.pdf`) in its rolling `latest` release, built from

@@ -13,7 +13,10 @@
    book's workflow, so that the volume is published in the `latest`
    release.
 4. Propose the stars with `python3 tools/citations.py PATH/TO/BOOK-REPO`
-   (build the book first), then adjust them by hand.
+   (build the book first), then adjust them by hand and against the
+   reference texts of `SOURCES.md` (`tools/standard_terms.py`: a result
+   named in most of them is standard, one named in one or two is
+   specialised, unless the book itself builds on it).
 
 ## Rules
 

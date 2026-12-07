@@ -11,6 +11,19 @@ Calculus (several variables, ODEs), MT Measure Theory and probability, CA
 Complex Analysis, FA Functional Analysis, DT Distribution Theory
 (convolution, Fourier), DG Differential Geometry (curves and surfaces).
 
+## By book of the series
+
+| Book of the series | French references |
+|---|---|
+| Real Analysis | Darracq–Rombaldi, *Analyse pour la Licence*; Escofier, *Toute l'analyse de la Licence*; Aebischer, *Introduction à l'analyse* (L1); El Amrani, *Suites et séries*; Gourdon, *Analyse*; Monier, *Analyse MP*; Guinin–Joppin, *Précis Analyse MP*; *H Prépa MP*; Mercier, *Prépa CAPES analyse*; Ramis–Warusfel, *Tout-en-un L1, L2* |
+| Linear and Multilinear Algebra | Liret–Martinais, *Algèbre 1re année*; Monier, *Algèbre et géométrie MP* and *PC-PSI-PT*; Darracq–Rombaldi, *Algèbre et géométrie pour la Licence*; Mansuy–Mneimné, *Réduction des endomorphismes*; Escofier, *Toute l'algèbre de la Licence*; Rombaldi, *Agrégation, algèbre et géométrie*; Gourdon, *Algèbre et probabilités* |
+| Topology | El Hage Hassan, *Topologie générale et espaces normés*; Gourdon, *Analyse* (Ch. 1) |
+| Advanced Calculus for ML | Schwartz, *Analyse II, calcul différentiel et équations différentielles* |
+| Measure Theory | Briane–Pagès, *Théorie de l'intégration*; Dantzer, *Agrégation, analyse et probabilités*; Gourdon, *Algèbre et probabilités*; Buff–Garnier, *Mathématiques*; *Statistique et probabilités en 30 fiches* |
+| Functional Analysis | El Hage Hassan (normed spaces); Briane–Pagès (Fourier) |
+| Distribution Theory | Briane–Pagès (convolution, Fourier and Laplace transforms) |
+| All (what to know by heart) | Rodot–Rombaldi, *Formulaire de maths*; Fredon, *Mathématiques* and *Résumé du cours en fiches MPSI-MP*; David–Mustapha, *Tout le cours en fiches*; the three *L1L2 en 30 fiches*; the *Tout-en-un* MPSI and MP (Deschamps–Moulin et al.; Allano-Chevalier–Oudot) |
+
 ## Formula books and summaries (what to know by heart)
 
 | Text | Level | Topics |
@@ -71,14 +84,24 @@ Complex Analysis, FA Functional Analysis, DT Distribution Theory
 
 ## Calibration done
 
-- **Measure Theory** (December 2026), against Briane–Pagès, Ramis L3,
-  Dantzer, Gourdon, Colmez, Rohart, Tout-en-un MP and Escofier. Results
-  named in five or more of them: dominated and monotone convergence,
-  Fubini–Tonelli, distribution functions, Hölder–Minkowski, Jensen,
-  Markov and Bienaymé–Chebyshev, Borel–Cantelli, the weak law, convolution,
-  characteristic functions, change of variables with the Jacobian, the
-  Riemann–Lebesgue lemma, the Gamma function, Stirling's formula,
-  generating functions. Named in only one or two: Carathéodory, Dynkin,
-  Egorov, Lusin, Radon–Nikodym, Hahn–Jordan, Lebesgue differentiation,
-  uniform integrability, the zero–one law, conditional expectation and
-  martingales.
+**Measure Theory** (December 2026), against Briane–Pagès, Ramis L3,
+Dantzer, Gourdon, Colmez, Rohart, Tout-en-un MP and Escofier
+(`tools/standard_terms.py`).
+
+- Named in five or more of them, kept at 3 stars where the book has them:
+  dominated and monotone convergence, Fubini–Tonelli, distribution
+  functions, Hölder–Minkowski, Jensen, Markov and Bienaymé–Chebyshev,
+  Borel–Cantelli, the weak law, convolution, characteristic functions, the
+  Riemann–Lebesgue lemma.
+- Named in only one or two, lowered to 2 stars: Carathéodory's extension
+  theorem, the maximal inequality, the Jordan and Lebesgue decompositions,
+  the zero–one law. Radon–Nikodym, Dynkin's theorem, uniform
+  integrability and Vitali's theorem keep 3 stars because the book builds
+  on them (conditional expectation, uniqueness of measures, martingales).
+- Martingales and conditional expectation are absent from these books
+  (they stop before graduate probability); their stars follow the book.
+- Standard in these books but not in the Measure Theory book: continuity
+  of integrals depending on a parameter, the change of variables formula
+  in $\mathbf R^n$ (polar coordinates), the Gamma function, generating
+  functions of integer-valued variables, Stirling's formula. Candidates to
+  add to the book (or, for Stirling, to Real Analysis).
