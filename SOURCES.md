@@ -125,7 +125,17 @@ Complex Analysis, FA Functional Analysis, DT Distribution Theory
 | Melrose, *Functional Analysis* (MIT lecture notes) | FA |
 | Suzuki, *Kernel Methods for Machine Learning*; Shawe-Taylor & Cristianini, *Kernel Methods for Pattern Analysis*; Kung, *Kernel Methods and Machine Learning* | FA (kernels) |
 | Tao, *Analysis II* (metric and topological spaces) | Top |
-| Amann & Escher, *Analysis I* and *II* | RA, Top |
+| Amann & Escher, *Analysis I* and *II* | RA, Top; II also CA |
+| Sasane & Sasane, *A Friendly Approach to Complex Analysis* | CA |
+| Stewart & Tall, *Complex Analysis* | CA |
+| Stein & Shakarchi, *Complex Analysis* (Princeton Lectures II, in the four-volume set) | CA |
+| Needham, *Visual Complex Analysis* (scanned, read by OCR) | CA |
+| Eiderman, *An Introduction to Complex Analysis and the Laplace Transform* | CA |
+| Zill & Shanahan, *A First Course in Complex Analysis with Applications* | CA |
+| Howie, *Complex Analysis* | CA |
+| Murphy, *Complex Analysis: A Self-Study Guide* | CA |
+| Krantz, *A Guide to Complex Variables* | CA |
+| Godement, *Analysis II* and *III* (holomorphic functions, Riemann surfaces) | CA |
 | Abbott, *Understanding Analysis*; Sohrab, *Basic Real Analysis* | RA, Top |
 
 ## Further French texts used so far
@@ -135,7 +145,7 @@ Complex Analysis, FA Functional Analysis, DT Distribution Theory
 | Ouvrard, *Probabilités 1* (Licence) and *Probabilités 2* (Master, agrégation), scanned and read by OCR | MT (probability) |
 | Bacquelin, *Probabilités en prépas scientifiques* | MT (elementary probability) |
 | Schwartz, *Analyse, tome 4: applications à la théorie de la mesure* | MT, ACML |
-| Candelpergher, *Calcul intégral* | MT |
+| Candelpergher, *Calcul intégral* | MT, CA |
 
 ## Calibration done
 
@@ -238,3 +248,33 @@ machine learning, so its own use of a result counts more there.
   result, now with a box: support vector machines (2 stars) and principal
   components with kernel PCA (3 stars).
 
+**Complex Analysis** (December 2026), with `tools/standard_terms.py
+complex_analysis` and `tools/terms/complex_analysis.py`, in two domains:
+holomorphic functions (the 18 texts that use residues, Cauchy's integral
+formula or Laurent series at length: 15 English, among them the nine
+complex analysis textbooks, Garling 3, Jacob–Evans III, Amann–Escher II and
+Godement II–IV, and 3 French, Colmez, the Licence 2 tout-en-un and
+Candelpergher), and transforms (3 texts: Eiderman, Zill–Shanahan,
+Briane–Pagès), a small sample.
+
+- Named in more than three quarters of the texts, 3 stars: residues and
+  poles, Laurent series, analyticity of holomorphic functions, the maximum
+  modulus principle, Liouville, Cauchy's integral formula and theorem,
+  primitives, the radius of convergence, the principal logarithm, the mean
+  value property, harmonic functions, essential and isolated
+  singularities, meromorphic and entire functions, the extended plane.
+  Raised from 1 to 2: domains, the Riemann sphere and the $n$-th roots of
+  unity.
+- Lowered from 3 to 2, named in less than a fifth of the texts: the
+  Weierstrass factorisation and the product formula for the sine, the
+  automorphisms of the disc, the monodromy theorem, the keyhole contour
+  and the sum of $\sum 1/n^2$ by residues.
+- Kept at 3 although the count is low, because the book builds on them:
+  the Cauchy–Hadamard formula (the texts say "radius of convergence", 83%),
+  holomorphic inverse functions (used for conformal equivalences and the
+  Riemann mapping theorem), the Gamma function with its reflection formula
+  (the Gamma function itself, 61%), Jordan's lemma and Schwarz reflection.
+- Not in the book and named in a quarter to a third of the texts: Picard's
+  theorems (mentioned in a remark), Runge's theorem and the Joukowski map
+  (an exercise); Jensen's formula, Harnack's inequality (an exercise),
+  Phragmén–Lindelöf and Hadamard's factorisation are rarer.
