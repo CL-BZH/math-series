@@ -105,6 +105,23 @@ Complex Analysis, FA Functional Analysis, DT Distribution Theory
 | Billingsley, *Probability and Measure* | MT (probability) |
 | Durrett, *Probability: Theory and Examples* | MT (probability) |
 | Grimmett & Stirzaker, *Probability and Random Processes* | MT (probability) |
+| Ó Searcóid, *Metric Spaces* | Top |
+| Shirali & Vasudeva, *Metric Spaces* | Top |
+| Magnus, *Metric Spaces: A Companion to Analysis* | Top |
+| Bryant, *Metric Spaces: Iteration and Application* (scanned, read by OCR) | Top |
+| Reisel, *Elementary Theory of Metric Spaces* | Top |
+| Gopal et al., *An Introduction to Metric Spaces* | Top |
+| Garling, *A Course in Mathematical Analysis*, Vol. 2 | Top |
+| Adhikari & Adhikari, *Basic Topology* 1 and 2 | Top |
+| López, *Point-Set Topology: A Working Textbook* | Top |
+| McCluskey & McMaster, *Undergraduate Topology* | Top |
+| Krantz, *A Guide to Topology* | Top |
+| Saveliev, *Topology Illustrated* | Top |
+| Alabiso & Weiss, *A Primer on Hilbert Space Theory* | Top, FA |
+| Rudin, *Principles of Mathematical Analysis* | RA, Top |
+| Tao, *Analysis II* (metric and topological spaces) | Top |
+| Amann & Escher, *Analysis I* and *II* | RA, Top |
+| Abbott, *Understanding Analysis*; Sohrab, *Basic Real Analysis* | RA, Top |
 
 ## Further French texts used so far
 
@@ -151,3 +168,33 @@ Durrett, Grimmett & Stirzaker, Schilling, Ouvrard 2).
   formula in $\mathbf R^n$ with polar coordinates, and generating
   functions. Stirling's formula and the Gamma function are in Real
   Analysis, Chapter 13.
+
+**Topology** (December 2026), with `tools/standard_terms.py topology` and
+`tools/terms/topology.py`, in two domains: metric spaces (the 30 texts that
+treat metric or normed spaces at length: 18 English, among them the six
+books on metric spaces, and 12 French, the prépa MP courses, Gourdon,
+Colmez, Dantzer, Briane–Pagès, El Hage Hassan and the Licence 2
+tout-en-un), and general topology (12 texts that treat topological spaces
+in their own right: 10 English, El Hage Hassan and Colmez).
+
+- Named in more than three quarters of the texts, 3 stars: connectedness,
+  uniform continuity and uniform convergence, balls, Cauchy sequences,
+  dense sets, Lipschitz maps, the intermediate value theorem, Weierstrass
+  approximation, contractions, Bolzano–Weierstrass; in general topology,
+  subspace and product topologies, Hausdorff and metrizable spaces,
+  separability and second countability, regular spaces, quotients and
+  bases. Raised to 3: the diameter, isometries, Cauchy–Schwarz (60%) and
+  connected components.
+- Lowered from 3 to 2, named in less than a third of the texts: the mean
+  value inequality, initial topologies, extension of uniformly continuous
+  maps from a dense set, Cantor's intersection theorem, Riesz's theorem,
+  Picard–Lindelöf, Tietze, the box topology, the Sorgenfrey line, nets,
+  uniform and Lipschitz equivalence of metrics, and the Lebesgue number.
+- Kept at 3 although the count is low: the distance to a set, on which
+  the book builds (the texts write $d(x,A)$ without naming it), Heine's
+  theorem (8 of the 12 French texts; English texts rarely name it),
+  Stone–Weierstrass and maps from compact to Hausdorff spaces.
+- Not in the book and standard in neither domain: the Stone–Čech
+  compactification, paracompactness and the fundamental group (a quarter
+  to a third of the general texts, mostly graduate).
+
