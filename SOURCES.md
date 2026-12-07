@@ -1,10 +1,12 @@
 # Reference texts used to calibrate the Essentials
 
 Each book of the series lists its own sources in its `references/`
-directory. The texts below are general references, mostly French, used to
-check what is *standard*: which results and methods a student at that
-level is expected to know, and so how many stars an item deserves. They
-are not copied; see `tools/standard_terms.py`. No PDF is stored here.
+directory. To calibrate the stars of its Essentials, every uploaded text
+that treats the topic is used, English and French: the textbooks behind
+the book and the general references below. They show what is *standard*,
+which results and methods a student at that level is expected to know,
+and so how many stars an item deserves. Nothing is copied from them; see
+`tools/standard_terms.py`. No PDF is stored here.
 
 Topics: RA Real Analysis, LA Linear Algebra, TOP Topology, ACML Advanced
 Calculus (several variables, ODEs), MT Measure Theory and probability, CA
@@ -82,27 +84,52 @@ Complex Analysis, FA Functional Analysis, DT Distribution Theory
 | Colmez, *Éléments d'analyse et d'algèbre* | M1 | FA, MT, DT, CA |
 | Mercier, *Prépa CAPES: Analyse*, *Algèbre, arithmétique* | CAPES | RA, LA |
 
+## English texts used so far
+
+| Text | Topics |
+|------|--------|
+| Axler, *Measure, Integration & Real Analysis* | MT, FA |
+| Torres & Ziemer, *Modern Real Analysis* | MT |
+| Heil, *Introduction to Real Analysis* | MT |
+| Stein & Shakarchi, *Real Analysis* (Princeton Lectures III) | MT |
+| Jacob & Evans, *A Course in Analysis*, Vol. III | MT, CA |
+| Garling, *A Course in Mathematical Analysis*, Vol. 3 | MT, CA |
+| Amann & Escher, *Analysis III* | MT |
+| Godement, *Analysis IV* | MT, FA |
+| Tao, *Analysis II* (last chapters) | MT |
+| Duistermaat & Kolk, *Multidimensional Real Analysis II* (no σ-algebras; not counted for MT) | ACML |
+| Apostol, *Mathematical Analysis* (scanned, no text) | RA, MT |
+
 ## Calibration done
 
-**Measure Theory** (December 2026), against Briane–Pagès, Ramis L3,
-Dantzer, Gourdon, Colmez, Rohart, Tout-en-un MP and Escofier
-(`tools/standard_terms.py`).
+**Measure Theory** (December 2026), with `tools/standard_terms.py
+measure_theory` and `tools/terms/measure_theory.py`. Results of measure and
+integration are compared with the 13 texts that treat measurable functions
+(9 English, 4 French: Briane–Pagès, Colmez, Ramis L3, Candelpergher);
+results of probability with the 16 texts that treat random variables (15
+French, mostly prépa level, and Axler).
 
-- Named in five or more of them, kept at 3 stars where the book has them:
-  dominated and monotone convergence, Fubini–Tonelli, distribution
-  functions, Hölder–Minkowski, Jensen, Markov and Bienaymé–Chebyshev,
-  Borel–Cantelli, the weak law, convolution, characteristic functions, the
-  Riemann–Lebesgue lemma.
-- Named in only one or two, lowered to 2 stars: Carathéodory's extension
-  theorem, the maximal inequality, the Jordan and Lebesgue decompositions,
-  the zero–one law. Radon–Nikodym, Dynkin's theorem, uniform
-  integrability and Vitali's theorem keep 3 stars because the book builds
-  on them (conditional expectation, uniqueness of measures, martingales).
-- Martingales and conditional expectation are absent from these books
-  (they stop before graduate probability); their stars follow the book.
-- Standard in these books but missing from the Measure Theory book, now
-  added to it: continuity of integrals depending on a parameter (with the
-  Gamma function as example), Lebesgue measure under linear maps and the
-  change of variables formula in $\mathbf R^n$ with polar coordinates,
-  and generating functions. Stirling's formula and the Gamma function are
-  in Real Analysis, Chapter 13.
+- Named in at least three quarters of the measure texts, 3 stars:
+  monotone and dominated convergence, Fatou, Fubini–Tonelli, convolution,
+  Hölder–Minkowski, distribution functions, Egorov (raised from 2), the
+  Cantor set (raised from 2). Carathéodory's extension theorem, named in
+  62%, is back at 3 stars (a first, French-only calibration had lowered
+  it); Lusin, 62%, rises from 1 to 2; Steinhaus's theorem (an exercise),
+  54%, gets 2 stars.
+- Named in a quarter or less: uniform integrability, Riesz–Fischer (often
+  stated as "$L^p$ is complete", which the count misses), regularity of
+  measures, differentiation and continuity under the integral sign (both
+  standard in the French prépa programme, under the name of integrals
+  depending on a parameter). They keep 3 stars because the book builds
+  on them.
+- Probability: the probability texts are elementary (prépa, Licence), so
+  they confirm Markov, Bienaymé–Chebyshev, generating functions and the
+  weak law, but say nothing about martingales, conditional expectation,
+  the strong law or Lévy's theorem, whose stars follow the book. Graduate
+  probability textbooks are needed to calibrate them.
+- Standard but missing from the book before this calibration, now added:
+  continuity of integrals depending on a parameter (with the Gamma
+  function), Lebesgue measure under linear maps, the change of variables
+  formula in $\mathbf R^n$ with polar coordinates, and generating
+  functions. Stirling's formula and the Gamma function are in Real
+  Analysis, Chapter 13.

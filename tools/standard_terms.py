@@ -1,93 +1,112 @@
 #!/usr/bin/env python3
-"""Count how often standard results are named in reference texts.
+"""Compare the stars of an Essentials volume with how standard each result
+is in reference texts.
 
-Usage: python3 tools/standard_terms.py TEXT_DIR
+Usage:
+  python3 tools/standard_terms.py TOPIC TEXT_DIR [TEXT_DIR ...]
+          [--essentials BOOK_REPO/book/essentials] [--min 2]
 
-TEXT_DIR holds the reference books as plain text (pdftotext -layout).
-For each result in TERMS (French regular expressions; measure theory and
-probability for now) and each source in SOURCES (a fragment of the text
-file name), prints the number of matches and the number of sources that
-name the result at all. A result named in many sources is standard; one
-named in one or two is specialised. Used to calibrate the stars of an
-Essentials volume (see template/README.md). The counts are rough: they
-depend on the text extraction and on wording. Add a TERMS list per topic.
+TOPIC names a module of tools/terms/ (for example measure_theory). Each
+TEXT_DIR holds reference books as plain text (pdftotext -layout), English
+or French. The module splits the topic into domains (for measure theory:
+measure and integration; probability), each with a marker; a text counts
+for a domain only if it matches the marker often enough, so whole
+directories of books on many subjects can be given.
+
+For each result of the module, the script counts, among the texts of its
+domain, those that name it at least --min times (default 2, to ignore a
+single index or bibliography entry). The share of texts that name a result measures how standard it
+is; the counts are rough, as they depend on wording and text extraction.
+With --essentials, it reads the stars of the box with the matching book
+label and flags the disagreements:
+
+  3 stars but named in fewer than a quarter of the texts   (specialised?)
+  0-1 star but named in more than half of the texts        (under-rated?)
+  standard (more than half) but absent from the book       (gap?)
+
+The flags are prompts for judgement, not rules: a result the book builds
+on keeps its stars even if few texts name it.
 """
+import argparse
 import glob
+import importlib
 import os
 import re
 import sys
 import unicodedata
 
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(HERE, "terms"))
 
-def N(s):
-    return unicodedata.normalize("NFC", s)
+
+def language(text):
+    en = len(re.findall(r"\bthe\b", text[:200000]))
+    fr = len(re.findall(r"\b(les|des|est)\b", text[:200000]))
+    return "en" if en > fr else "fr"
 
 
-# Measure Theory: Briane-Pages, Ramis L3, Dantzer, Gourdon (both),
-# Colmez, Rohart, Tout-en-un MP, Escofier.
-SOURCES = {'BP':'Analyse_-_Théorie','L3':'Buff','Dz':'Analyse_et_prob','GoA':'Les_maths_en_tête_-_Analyse','GoP':'Algèbre_et_probabilités_(Gourdon','Col':'Eléments_danalyse','Roh':'Toutes_les_maths_en_MPMPI','MP':'Maths_Tout-en-un_MPMP','Esc':'Toute_lanalyse'}
-TERMS = {
-'MCT/Beppo Levi':r'convergence monotone|beppo[- ]?levi',
-'Fatou':r'fatou',
-'DCT':r'convergence domin',
-'Fubini/Tonelli':r'fubini|tonelli',
-'Caratheodory':r'carath[ée]odory',
-'Dynkin/monotone class':r'classe monotone|dynkin|lambda-syst|π-syst|pi-syst',
-'uniqueness of measures':r'unicit[ée] (des|de la) mesure',
-'Egorov':r'egoro',
-'Lusin':r'lusin|louzine',
-'Radon-Nikodym':r'radon[- ]nikod',
-'Hahn/Jordan decomposition':r'd[ée]composition de (hahn|jordan)',
-'Lebesgue-Stieltjes/cdf':r'stieltjes|fonction de r[ée]partition',
-'Lebesgue differentiation':r'diff[ée]rentiation de lebesgue|points? de lebesgue|in[ée]galit[ée] maximale',
-'abs. continuous function':r'absolument continue',
-'Holder':r'h[öo]lder',
-'Minkowski':r'minkowski',
-'Riesz-Fischer':r'riesz[- ]fischer',
-'Jensen':r'jensen',
-'Markov ineq':r'in[ée]galit[ée] de markov',
-'Bienayme-Chebyshev':r'bienaym|tch[ée]bychev|chebyshev',
-'Borel-Cantelli':r'borel[- ]cantelli',
-'0-1 law':r'z[ée]ro[- ]un|loi du 0[- ]1|0-1 de kolmogorov',
-'weak LLN':r'loi faible des grands',
-'strong LLN':r'loi forte des grands',
-'CLT':r'central[- ]limite|limite centrale',
-'Levy continuity':r'th[ée]or[èe]me de (continuit[ée] de )?l[ée]vy|paul l[ée]vy',
-'characteristic function':r'fonction caract[ée]ristique',
-'convolution':r'convol',
-'Scheffe':r'scheff',
-'uniform integrability':r'uniform[ée]ment int[ée]grable|[ée]qui-?int[ée]grab',
-'continuity of parameter integrals':r'continuit[ée] (d.une int[ée]grale|sous le signe)|int[ée]grales? [àa] param[èe]tre',
-'differentiation under integral':r'd[ée]rivation sous le signe|d[ée]rivabilit[ée] (d.une int[ée]grale|sous)',
-'change of variables (Jacobian)':r'jacobien',
-'Riemann-Lebesgue lemma':r'riemann[- ]lebesgue',
-'Vitali set/non-measurable':r'non mesurable',
-'conditional expectation':r'esp[ée]rance conditionnelle',
-'martingale':r'martingale',
-'regularity':r'r[ée]gularit[ée] (ext[ée]rieure|int[ée]rieure)|mesure r[ée]guli[èe]re',
-'density of continuous/step fns':r'densit[ée] des fonctions (continues|[ée]tag)',
-'generating function':r'fonctions? g[ée]n[ée]ratrices?',
-'Gamma function':r'fonction gamma|fonction γ|γ\(x\)',
-'Gaussian integral':r'int[ée]grale de gauss',
-'Stirling':r'stirling',
-'convergence in probability':r'convergence en probabilit',
-'convergence in law':r'convergence en loi',
-'Slutsky':r'slutsky',
-}
+def stars(essentials):
+    found = {}
+    pat = re.compile(r"\\begin\{ess(?:def|thm|ex|proof)\}\[(\d)\]\{(?:[^{}]|\{[^{}]*\})*\}"
+                     r"\s*\{([^}]*)\}")
+    for path in glob.glob(os.path.join(essentials, "*.tex")):
+        for m in pat.finditer(open(path).read()):
+            label = m.group(2).strip()
+            if label:
+                found[label] = max(found.get(label, 0), int(m.group(1)))
+    return found
 
 
 def main():
-    os.chdir(sys.argv[1])
-    files = {k: [f for f in glob.glob("*.txt") if N(v) in N(f)]
-             for k, v in SOURCES.items()}
-    text = {k: open(f[0], errors="ignore").read().lower()
-            for k, f in files.items() if f}
-    print("%-36s" % "result" + "".join("%6s" % k for k in text)
-          + "  sources")
-    for name, pat in TERMS.items():
-        c = [len(re.findall(pat, text[k])) for k in text]
-        print("%-36s" % name + "".join("%6d" % x for x in c)
-              + "  %d" % sum(1 for x in c if x))
+    ap = argparse.ArgumentParser()
+    ap.add_argument("topic")
+    ap.add_argument("dirs", nargs="+")
+    ap.add_argument("--essentials")
+    ap.add_argument("--min", type=int, default=2)
+    a = ap.parse_args()
+    mod = importlib.import_module(a.topic)
+    texts = {}
+    domain_of = {dom: set() for dom in mod.DOMAINS}
+    for d in a.dirs:
+        for path in sorted(glob.glob(os.path.join(d, "*.txt"))):
+            t = unicodedata.normalize("NFC",
+                                      open(path, errors="ignore").read().lower())
+            name = os.path.basename(path)[:-4][:40]
+            for dom, (marker, k) in mod.DOMAINS.items():
+                if len(re.findall(marker, t)) >= k:
+                    domain_of[dom].add(name)
+                    texts[name] = (language(t), t)
+    for dom, names in domain_of.items():
+        ne = sum(1 for x in names if texts[x][0] == "en")
+        print(f"{dom}: {len(names)} texts ({ne} English, "
+              f"{len(names) - ne} French)")
+        for x in sorted(names):
+            print(f"  [{texts[x][0]}] {x}")
+    st = stars(a.essentials) if a.essentials else {}
+    print()
+    print(f"{'result':48s} {'dom':>4s} {'texts':>7s} {'share':>6s} "
+          f"{'en':>3s} {'fr':>3s} {'stars':>5s}  flag")
+    rows = []
+    for dom, name, label, pat in mod.TERMS:
+        pool = domain_of[dom]
+        n = len(pool)
+        hits = [k for k in pool if len(re.findall(pat, texts[k][1])) >= a.min]
+        en = sum(1 for k in hits if texts[k][0] == "en")
+        share = len(hits) / n if n else 0
+        s = st.get(label) if label else None
+        flag = ""
+        if not label or (a.essentials and label not in st):
+            if share > 0.5:
+                flag = "gap?"
+        elif s == 3 and share < 0.25:
+            flag = "specialised?"
+        elif s is not None and s <= 1 and share > 0.5:
+            flag = "under-rated?"
+        rows.append((share, name, dom[:4], f"{len(hits)}/{n}", en,
+                     len(hits) - en, "-" if s is None else str(s), flag))
+    for share, name, dom, k, en, fr, s, flag in sorted(rows, reverse=True):
+        print(f"{name:48s} {dom:>4s} {k:>7s} {share:6.0%} {en:3d} {fr:3d} "
+              f"{s:>5s}  {flag}")
 
 
 if __name__ == "__main__":
