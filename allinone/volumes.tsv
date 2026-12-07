@@ -1,0 +1,10 @@
+# order	repository	release asset prefix	title
+1	real-analysis	Real_Analysis	Real Analysis
+2	linear-algebra	Linear_Algebra	Linear and Multilinear Algebra
+3	topology	Topology	Topology
+4	advanced-calculus-for-ml	Advanced_Calculus_for_Machine_Learning	Advanced Calculus for Machine Learning
+5	measure-theory	Measure_Theory	Measure Theory
+6	complex-analysis	Complex_Analysis	Complex Analysis
+7	functional-analysis	Functional_Analysis	Functional Analysis
+8	distribution-theory	Distribution_Theory	Distribution Theory
+9	differential-geometry	Differential_Geometry	Differential Geometry

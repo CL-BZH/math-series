@@ -1,0 +1,51 @@
+% =====================================================================
+%  The Essentials of the series, bound together: the series map, then
+%  the Essentials volume of each book, in reading order.
+%  Build: make (fetches the published volumes, then compiles).
+% =====================================================================
+\documentclass[11pt,a4paper,openany]{book}
+\usepackage[margin=2.2cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[sc]{mathpazo}
+\usepackage{xcolor,pdfpages,booktabs,tabularx,enumitem}
+\usepackage[hidelinks,bookmarksnumbered]{hyperref}
+\definecolor{bookaccent}{RGB}{31,78,121}
+\hypersetup{pdftitle={The Essentials of the Series}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{0.5em}
+
+% \volume{title}{pdf}: one Essentials volume, all its pages
+\newcommand{\volume}[2]{\includepdf[pages=-,
+  addtotoc={1,chapter,0,#1,vol:#1}]{#2}}
+% \missingvolume{title}{repository}: a book whose Essentials are not
+% published yet
+\newcommand{\missingvolume}[2]{\cleardoublepage
+  \phantomsection\addcontentsline{toc}{chapter}{#1 (not yet available)}%
+  {\color{bookaccent}\LARGE\bfseries #1}\par\medskip
+  The Essentials of this book are not published yet. The book itself is
+  at \url{https://github.com/CL-BZH/#2}.\par}
+
+\begin{document}
+\begin{center}
+  {\color{bookaccent}\Huge\bfseries The Essentials of the Series}\\[0.6em]
+  {\large\itshape What to retain from each book, in reading order}\\[1em]
+  Christophe Louargant\quad\textperiodcentered\quad\today
+\end{center}
+
+\section*{How to use this volume}
+Each book of the series has an Essentials volume: for every chapter, the
+definitions, statements, methods, the proofs worth knowing (as their
+idea), classic examples, pitfalls and typical exercises. Every box can be
+read on its own; its corner gives the number and page of the result in
+the book. This volume binds them together, after a map of the series.
+
+Stars rate each item: three stars, \emph{core} (know the statement by
+heart, and the proof idea when one is given); two, \emph{working
+knowledge} (know the statement and when to use it); one,
+\emph{recognise}; none, \emph{reference}.
+
+\section*{The series}
+\input{series-map}
+
+{\small\tableofcontents}
+\input{volumes}
+\end{document}

@@ -1,0 +1,36 @@
+name: Build the all-in-one Essentials
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch the published Essentials volumes
+        run: python3 tools/assemble.py
+
+      - name: Compile the all-in-one volume
+        uses: xu-cheng/latex-action@v3
+        with:
+          root_file: main.tex
+          working_directory: allinone
+
+      - name: Publish to the rolling "latest" release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p out
+          cp allinone/main.pdf out/Essentials_All_in_One.pdf
+          gh release view latest >/dev/null 2>&1 || \
+            gh release create latest --title "Latest build" --notes "Rebuilt automatically."
+          gh release upload latest out/*.pdf --clobber
