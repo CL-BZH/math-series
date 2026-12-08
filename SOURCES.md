@@ -446,6 +446,6 @@ linear algebra books listed above.
   $\dual V\otimes W\cong\Lin(V,W)$, the transformation law of tensors, the
   wedge product, wedges and subspaces, and the determinant as the top
   exterior power.
-- Standard but only an exercise of the book: the Vandermonde determinant
-  (63%). Rarer and not in the book: Gershgorin's discs and the Rayleigh
-  quotient (15% each).
+- Moved from an exercise into the text, at 3 stars: the Vandermonde
+  determinant (63%), with interpolation as an example. Rarer and not in
+  the book: Gershgorin's discs and the Rayleigh quotient (15% each).

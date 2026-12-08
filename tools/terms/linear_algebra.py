@@ -101,7 +101,7 @@ TERMS = [
      r"adjugate|classical adjoint|comatrice"),
     ("linear", "Cramer's rule", "determinants:thm:adjugate",
      r"cramer"),
-    ("linear", "Vandermonde determinant", "determinants:exr:vandermonde",
+    ("linear", "Vandermonde determinant", "determinants:thm:vandermonde",
      r"vandermonde"),
     ("linear", "Block triangular determinant", "determinants:cor:consequences",
      r"block (upper )?triangular|triangulaires? par blocs"),
