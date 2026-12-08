@@ -11,7 +11,7 @@ by the author).
 | # | Book | Repository | Builds on | Book | Essentials |
 |---|------|------------|-----------|------|------------|
 | 1 | Real Analysis | [real-analysis](https://github.com/CL-BZH/real-analysis) | school algebra and sets | in progress | drafted |
-| 2 | Linear and Multilinear Algebra | [linear-algebra](https://github.com/CL-BZH/linear-algebra) | Real Analysis | in progress | planned |
+| 2 | Linear and Multilinear Algebra | [linear-algebra](https://github.com/CL-BZH/linear-algebra) | Real Analysis | in progress | drafted |
 | 3 | Topology | [topology](https://github.com/CL-BZH/topology) | Real Analysis | drafted | drafted |
 | 4 | Advanced Calculus for Machine Learning | [advanced-calculus-for-ml](https://github.com/CL-BZH/advanced-calculus-for-ml) | Real Analysis, Linear Algebra | in progress | planned (has cheat sheets) |
 | 5 | Measure Theory | [measure-theory](https://github.com/CL-BZH/measure-theory) | Real Analysis | drafted | drafted (pilot) |
@@ -42,8 +42,8 @@ Dashed arrows: only a few analysis results, quoted in an appendix.
 
 ## Next
 
-- Essentials: Real Analysis, Measure Theory, Topology, Functional
-  Analysis, Complex Analysis, Distribution Theory and Differential Geometry
-  are drafted and calibrated; next Linear Algebra and Advanced Calculus,
-  with the same template.
+- Essentials: Real Analysis, Linear Algebra, Measure Theory, Topology,
+  Functional Analysis, Complex Analysis, Distribution Theory and
+  Differential Geometry are drafted and calibrated; next Advanced
+  Calculus, with the same template.
 - Books: probability is the candidate for the next book.

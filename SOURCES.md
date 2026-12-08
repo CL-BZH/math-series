@@ -162,6 +162,10 @@ Complex Analysis, FA Functional Analysis, DT Distribution Theory
 | Amari, *Information Geometry and Its Applications* | DG (information geometry) |
 | Barfoot, *State Estimation for Robotics*; Solà, Deray & Atchuthan, *A micro Lie theory for state estimation in robotics* | DG (Lie groups, estimation) |
 | *A Mathematical Introduction to General Relativity*, Chapter 1 | DG |
+| Axler, *Linear Algebra Done Right* (4th ed.); Johnston, *Advanced Linear and Matrix Algebra* | LA |
+| Roman, *Advanced Linear Algebra*; Loehr, *Advanced Linear Algebra*; Woerdeman, *Advanced Linear Algebra*; Chang, *Advanced Linear Algebra with an Introduction to Module Theory*; Weintraub, *A Guide to Advanced Linear Algebra* | LA |
+| Greub, *Multilinear Algebra* | LA (tensors, exterior algebra) |
+| DeBonis, *Introduction to Linear Algebra*; Margalit & Rabinoff, *Interactive Linear Algebra*; Strang, chapter on the singular value decomposition | LA |
 
 ## Further French texts used so far
 
@@ -178,6 +182,7 @@ Complex Analysis, FA Functional Analysis, DT Distribution Theory
 | Hulin, *Théorie des distributions, analyse de Fourier* (Paris-Saclay M1 notes) | DT |
 | Boumaza, *Théorie des distributions* (Sup Galilée MACS notes) | DT |
 | Lesfari, *Éléments de géométrie différentielle* (no usable text layer, read by OCR) | DG |
+| Le Stum, *Algèbre linéaire et bilinéaire* (Rennes course notes) | LA |
 
 ## Calibration done
 
@@ -410,3 +415,37 @@ solution manual was left out, so as not to count his book twice.
 - Moved from exercises into the text, at 3 stars: Cauchy--Schwarz for
   integrals (72%), with the integrability of products, the hyperbolic
   functions (62%) and the beta function (53%).
+
+**Linear and Multilinear Algebra** (December 2026), with
+`tools/standard_terms.py linear_algebra` and
+`tools/terms/linear_algebra.py`, in four domains: the core course (27 texts
+that name eigenvalues at least 40 times: 8 English, 19 French), the
+singular value decomposition (8 English texts; the French ones barely name
+it), bilinear and quadratic forms (22 texts: 6 English, 16 French), and
+tensor products and the exterior algebra (9 texts: 7 English, 2 French).
+The English texts are the textbooks of the book and the other advanced
+linear algebra books listed above.
+
+- Gaps found and added to the book as corollaries: Bessel's inequality
+  (56%: 4 English, 11 French; Chapter 9) and the Dunford, or
+  Jordan--Chevalley, decomposition (41%: 9 French, 2 English, where it is
+  an exercise; Chapter 8).
+- Raised to 3 stars: non-degenerate forms (68%), Cramer's rule with the
+  adjugate (52%) and the polar decomposition (52%).
+- Lowered to 2 stars: the Kronecker product (22%) and principal component
+  analysis (12%), which the book needs for its machine-learning thread but
+  which standard texts treat little. The companion matrix (52%) has 2
+  stars: in the book it is a lemma on the way to Cayley--Hamilton.
+- Kept at 3 although the count is low, because the book builds on them
+  and the counts miss results stated without the book's name: the
+  replacement lemma, row rank equals column rank, the first isomorphism
+  theorem, annihilators and the transpose of a linear map, the
+  independence of eigenvectors for distinct eigenvalues, algebraic and
+  geometric multiplicities, trace and determinant as sum and product of
+  the eigenvalues, Schur's theorem, the signature from the eigenvalues,
+  $\dual V\otimes W\cong\Lin(V,W)$, the transformation law of tensors, the
+  wedge product, wedges and subspaces, and the determinant as the top
+  exterior power.
+- Standard but only an exercise of the book: the Vandermonde determinant
+  (63%). Rarer and not in the book: Gershgorin's discs and the Rayleigh
+  quotient (15% each).
