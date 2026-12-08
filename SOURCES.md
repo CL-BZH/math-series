@@ -138,6 +138,11 @@ Complex Analysis, FA Functional Analysis, DT Distribution Theory
 | Krantz, *A Guide to Complex Variables* | CA |
 | Godement, *Analysis II* and *III* (holomorphic functions, Riemann surfaces; Fourier series and integrals) | CA, DT (Fourier) |
 | Abbott, *Understanding Analysis*; Sohrab, *Basic Real Analysis* | RA, Top |
+| Sasane, *The How and Why of One Variable Calculus*; Tao, *Analysis I*; Zorich, *Mathematical Analysis I*; Laczkovich & Sós, *Real Analysis*; Ross, *Elementary Analysis* | RA |
+| Howie, *Real Analysis*; Pugh, *Real Mathematical Analysis*; Krantz, *Real Analysis and Foundations*; Little, Teo & van Brunt, *Real Analysis via Sequences and Series* | RA |
+| Ghorpade & Limaye, *A Course in Calculus and Real Analysis*; Schinazi, *From Calculus to Analysis*; Protter, *Basic Elements of Real Analysis* | RA |
+| Jacob & Evans, *A Course in Analysis*, Vol. I and II; Garling, *A Course in Mathematical Analysis*, Vol. 1; Godement, *Analysis I*; Simon, *An Introduction to Multivariable Mathematics* | RA |
+| Jacob & Evans, *A Course in Analysis*, Vol. IV (scanned; OCR incomplete, not counted) | RA (Fourier) |
 | Strichartz, *A Guide to Distribution Theory and Fourier Transforms* (scanned, read by OCR) | DT |
 | Duistermaat & Kolk, *Distributions: Theory and Applications* | DT |
 | van Dijk, *Distribution Theory: Convolution, Fourier Transform, and Laplace Transform* | DT |
@@ -370,3 +375,37 @@ and Solà estimation on groups, a small sample).
 - Standard but only in an exercise of the book: minimal surfaces
   (catenoid and helicoid, 67% of the curves-and-surfaces texts). Rarer
   and not in the book: Jacobi fields beyond the quoted equation (17%).
+
+**Real Analysis** (December 2026), with `tools/standard_terms.py
+real_analysis` and `tools/terms/real_analysis.py`, in four domains: the
+core course (39 texts that state the mean value theorem: 22 English, 17
+French), bounded variation and the Stieltjes integral (23 texts), Fourier
+series (31) and the Gamma function and Stirling's formula (36). The texts
+already listed for other books count where they match a domain; Sohrab's
+solution manual was left out, so as not to count his book twice.
+
+- Gap found by the French texts, now added to the book (Chapter 10, a new
+  last section): comparison of functions with $o$, $O$ and $\sim$ (67% of
+  the texts: 16 of 17 French, 10 of 22 English), asymptotic expansions
+  (*développements limités*, 54%: all 17 French, 4 English), the
+  Taylor--Young formula (14 French, 1 English), Taylor's formula with
+  integral remainder (46%), and the comparison of series and integrals by
+  equivalents. Added to Chapter 3: adjacent sequences and recursive
+  sequences $x_{n+1}=f(x_n)$ (13 French texts each, no English one), and
+  Cesàro's lemma, moved from an exercise into the text.
+- Raised to 3 stars: the binomial theorem (85%), the inverse
+  trigonometric functions (88%), contractions and fixed points (82%),
+  Wallis's integrals (81%), countable sets (72%), step functions (70%),
+  one-sided limits (60%) and the limits of monotone functions (52%).
+- Lowered from 3 to 2: Carathéodory's characterisation (13%), Thomae's
+  function, the irrationality of $\sqrt2$ and Bernoulli's inequality
+  (10%), the three-chords lemma, Bohr--Mollerup (6%), $\Gamma(\frac12)=\sqrt\pi$
+  and the uniqueness of the complete ordered field (3%).
+- Kept at 3 although the count is low, because the book builds on them
+  and the texts state them without the book's name: the approximation
+  property of the supremum, Riemann's criterion and Lebesgue's criterion,
+  the algebraic limit theorem, the term test, term-by-term
+  differentiation, uniform limits of continuous functions, convexity
+  through $f''$, the definition of $\pi$ and of $e$, and the Basel sum.
+- Standard but only exercises in the book: Cauchy--Schwarz for integrals
+  (72%), hyperbolic functions (62%) and the Beta function (53%).
