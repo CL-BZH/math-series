@@ -449,3 +449,38 @@ linear algebra books listed above.
 - Moved from an exercise into the text, at 3 stars: the Vandermonde
   determinant (63%), with interpolation as an example. Rarer and not in
   the book: Gershgorin's discs and the Rayleigh quotient (15% each).
+
+**Advanced Calculus for Machine Learning** (December 2026), with
+`tools/standard_terms.py advanced_calculus` and
+`tools/terms/advanced_calculus.py`, in six domains: linear algebra (47
+texts: 28 English, 19 French), differential calculus (44: 34 English, 10
+French), manifolds (37: 35 English, 2 French), measure and integration
+(52: 42 English, 10 French), differential forms (32: 24 English, 8 French)
+and differential equations (29: 19 English, 10 French). The Essentials
+replace the earlier cheat sheets.
+
+- Gap found and added to the book as a corollary: the variation of
+  constants formula for $x' = Ax + b(t)$ (41%: 9 French, 3 English;
+  Chapter 26), with an exercise on resonance. Also frequent and not in the
+  book, left out because the book does not need them: the Wronskian (41%)
+  and Euler's identity for homogeneous functions (20%).
+- Raised to 3 stars (50% or more): the tangent bundle (57%), partitions of
+  unity (56%), geodesics and the exponential map (54%).
+- Kept at 3 although the count is low, because the book builds on them:
+  affine spaces and affine maps (the book's starting point; 15--17%),
+  annihilators and the transpose, the Courant--Fischer theorem, the
+  pseudo-inverse, Eckart--Young and principal components, Newton's method,
+  the $\pi$--$\lambda$ theorem, the continuity of measures, push-forward
+  measures, differentiation under the integral sign, conditional
+  expectation, the interior product, and the differentials of the
+  determinant and of the inverse.
+- Lowered to 2 stars, as results the book uses only in their own
+  chapter: Morse's lemma (25%), the derivative of a simple eigenvalue,
+  Euler's method (7%), Young's inequality, Doob--Dynkin, Cauchy--Binet and
+  the divergence for a general volume.
+- The machine-learning results are absent from the pure-mathematics
+  corpus (0--3%) and keep the stars the book's use gives them:
+  backpropagation and automatic differentiation, gradient descent and its
+  rates, the KKT conditions, projected gradient descent, the Fisher
+  metric, the natural gradient, exponential families, the
+  Kullback--Leibler divergence, the Lie derivative and Cartan's formula.
