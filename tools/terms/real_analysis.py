@@ -269,7 +269,7 @@ TERMS = [
     ("analysis", "Mean value theorem for integrals", "integral:exr:mean-value",
      r"mean value theorem for integrals|formule de la moyenne|"
      r"premi[èe]re formule de la moyenne"),
-    ("analysis", "Cauchy-Schwarz for integrals", "integral:exr:cauchy-schwarz",
+    ("analysis", "Cauchy-Schwarz for integrals", "integral:thm:cauchy-schwarz",
      r"cauchy.{0,3}schwarz"),
     ("analysis", "Improper integrals", "integral:def:improper",
      r"improper integrals?|int[ée]grales? (g[ée]n[ée]ralis[ée]es?|impropres?)"),
@@ -316,7 +316,7 @@ TERMS = [
      r"(positive )?(zero|z[ée]ro)"),
     ("analysis", "Inverse trigonometric functions", "elementary:thm:arctan",
      r"arctan|arc ?tangente|arcsin"),
-    ("analysis", "Hyperbolic functions", "elementary:exr:hyperbolic",
+    ("analysis", "Hyperbolic functions", "elementary:prop:hyperbolic",
      r"hyperbolic (sine|cosine|functions)|sinus hyperbolique|cosh"),
     ("analysis", "Smooth non-analytic function", "elementary:thm:smooth",
      r"e\s?[-−]1/x\s?2|non-?analytic|pas d[ée]veloppable en s[ée]rie enti[èe]re"),
@@ -367,7 +367,7 @@ TERMS = [
      r"stirling"),
     ("gamma", "Gamma(1/2)=sqrt(pi)", "gamma:cor:half",
      r"γ\s?\(\s?1\s?/\s?2\s?\)|gamma\(1/2\)"),
-    ("gamma", "Beta function", "gamma:exr:beta",
+    ("gamma", "Beta function", "gamma:thm:beta",
      r"beta function|fonction b[êe]ta|b\s?\(\s?x\s?,\s?y\s?\)"),
 ]
 

@@ -407,5 +407,6 @@ solution manual was left out, so as not to count his book twice.
   the algebraic limit theorem, the term test, term-by-term
   differentiation, uniform limits of continuous functions, convexity
   through $f''$, the definition of $\pi$ and of $e$, and the Basel sum.
-- Standard but only exercises in the book: Cauchy--Schwarz for integrals
-  (72%), hyperbolic functions (62%) and the Beta function (53%).
+- Moved from exercises into the text, at 3 stars: Cauchy--Schwarz for
+  integrals (72%), with the integrability of products, the hyperbolic
+  functions (62%) and the beta function (53%).
