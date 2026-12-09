@@ -49,11 +49,11 @@ kernels in the Gaussian process chapter).
 
 ## Next
 
-- Essentials: all nine books have drafted and calibrated Essentials
-  (Advanced Calculus last, replacing its cheat sheets).
+- Essentials: all ten books have drafted and calibrated Essentials
+  (Advanced Calculus replacing its cheat sheets, Probability last).
 - Essentials: consistency pass done (Dec 2026): every box states its
   setting, a method box in every chapter where the book has a procedure,
-  proof boxes in all nine volumes.
+  proof boxes in all volumes.
 - Books: probability is the next book (scope approved Dec 2026), working
   title *Probability for Machine Learning*, starting where Measure Theory
   Ch. 13--17 stop. Five parts, about 18 chapters: Gaussian structure
@@ -66,6 +66,5 @@ kernels in the Gaussian process chapter).
   filters, diffusion models). Repository CL-BZH/probability set up from
   the series layout (Dec 2026); all 18 chapters drafted, with exercises,
   solutions and data-driven figures; reviewed (six independent
-  reviewers), and its Essentials drafted and calibrated (Dec 2026). The
-  all-in-one volume shows a placeholder until the Essentials are
-  published by the book's workflow.
+  reviewers), and its Essentials drafted, calibrated and published
+  (Dec 2026), in the all-in-one volume with the other nine.
