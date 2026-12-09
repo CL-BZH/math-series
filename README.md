@@ -37,8 +37,8 @@ book and volume is in [`ROADMAP.md`](ROADMAP.md)):
 8. [Distribution Theory: Essentials](https://github.com/CL-BZH/distribution-theory/releases/download/latest/Distribution_Theory_Essentials.pdf)
 9. [Differential Geometry: Essentials](https://github.com/CL-BZH/differential-geometry/releases/download/latest/Differential_Geometry_Essentials.pdf)
 
-The Essentials of *Probability for Machine Learning* (book 10) are not
-started yet. The all-in-one volume, which binds the nine, is published
+The Essentials of *Probability for Machine Learning* (book 10) are
+drafted and will be listed here once the book's workflow publishes them. The all-in-one volume, which binds the nine, is published
 as [Essentials_All_in_One.pdf](https://github.com/CL-BZH/math-series/releases/download/latest/Essentials_All_in_One.pdf).
 
 ## Building the all-in-one volume

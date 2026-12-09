@@ -485,6 +485,48 @@ replace the earlier cheat sheets.
   metric, the natural gradient, exponential families, the
   Kullback--Leibler divergence, the Lie derivative and Cartan's formula.
 
+**Probability for Machine Learning** (December 2026), with
+`tools/standard_terms.py probability` and `tools/terms/probability.py`, in
+eight domains: probability (41 texts that use random variables
+throughout: 25 English, 16 French, from the prépa and Licence courses to
+Kallenberg), concentration (5: Boucheron–Lugosi–Massart, Vershynin,
+Mohri et al., Mitzenmacher–Upfal, Bhattacharya–Waymire), learning theory
+(7), information (8, Cover–Thomas among them), Markov chains (18), Monte
+Carlo (8), stochastic calculus (7: Le Gall, Särkkä–Solin, Kallenberg and
+graduate probability texts) and filtering (6). Apart from the first, the
+pools are small and English only, and the counts are rough; the
+extraction of Murphy's *Advanced Topics* misses most of its text.
+
+- Named in more than three quarters of their domain, 3 stars:
+  Metropolis–Hastings, the Kalman filter, Hoeffding and Chernoff,
+  Brownian motion, stationary laws, aperiodicity, detailed balance, the
+  VC dimension, Rademacher complexity, state-space models, particle
+  filters, bounded differences, rejection sampling, the divergence and
+  mutual information.
+- Raised from 2 to 3: recurrence and transience (94%), Sauer–Shelah
+  (86%), the EKF and UKF (83%), the RTS smoother (67%), Bayes' formula
+  with conditional densities (61%), $f$-divergences and the two gradient
+  estimators (50%).
+- Lowered from 3 to 2: the Efron–Stein inequality (one text of five, and
+  not used later in the book), the Box–Muller example and the marginal
+  likelihood (Occam's razor).
+- Kept at 3 although named in fewer than a quarter of their domain,
+  because the book builds on them: Gaussian conditioning and the best
+  linear predictor (Kalman filter, Gaussian processes), Gaussian
+  processes and their kernels, the concentration of the Gaussian norm,
+  mixing times and the spectral gap, the strong Markov property (used for
+  Brownian motion), Gibbs' inequality and the Donsker–Varadhan formula,
+  the ELBO and mean field, the effective sample size and the integrated
+  autocorrelation time, Euler–Maruyama, the Fokker–Planck equation and
+  the Lyapunov equation, and the last chapter (score matching, Tweedie,
+  diffusion models), which only a few recent texts treat; the pools
+  are dominated by general probability books.
+- The convergence theorem for general-state MCMC (50% with burn-in and
+  diagnostics) keeps 2, as it is quoted without proof. Standard and
+  absent as separate boxes: the Markov property, the chain rule for
+  entropy and geometric Brownian motion, which sit inside other boxes or
+  in exercises.
+
 **Recalibration across the series** (December 2026, consistency pass).
 The early volumes were calibrated with a three-quarters threshold for 3
 stars, and the corpus has grown since; the series rule is now that a

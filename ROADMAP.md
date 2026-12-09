@@ -19,7 +19,7 @@ by the author).
 | 7 | Functional Analysis | [functional-analysis](https://github.com/CL-BZH/functional-analysis) | Topology, Measure Theory | drafted, independently checked | drafted |
 | 8 | Distribution Theory | [distribution-theory](https://github.com/CL-BZH/distribution-theory) | Measure Theory | drafted | drafted |
 | 9 | Differential Geometry | [differential-geometry](https://github.com/CL-BZH/differential-geometry) | Topology, Linear Algebra (analysis in R^n from Advanced Calculus and Measure Theory) | drafted | drafted |
-| 10 | Probability for Machine Learning | [probability](https://github.com/CL-BZH/probability) | Measure Theory (Ch. 13–17), Linear Algebra, Advanced Calculus, Functional Analysis (kernels) | drafted | not started |
+| 10 | Probability for Machine Learning | [probability](https://github.com/CL-BZH/probability) | Measure Theory (Ch. 13–17), Linear Algebra, Advanced Calculus, Functional Analysis (kernels) | drafted | drafted |
 
 ```mermaid
 graph LR
@@ -65,6 +65,7 @@ kernels in the Gaussian process chapter).
   motion, Ito calculus, SDEs and Fokker--Planck, Kalman and particle
   filters, diffusion models). Repository CL-BZH/probability set up from
   the series layout (Dec 2026); all 18 chapters drafted, with exercises,
-  solutions and data-driven figures. Next: a review pass, then the
-  Essentials. Listed in the all-in-one volume, which shows a placeholder
-  until its Essentials exist.
+  solutions and data-driven figures; reviewed (six independent
+  reviewers), and its Essentials drafted and calibrated (Dec 2026). The
+  all-in-one volume shows a placeholder until the Essentials are
+  published by the book's workflow.
