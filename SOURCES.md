@@ -484,3 +484,36 @@ replace the earlier cheat sheets.
   rates, the KKT conditions, projected gradient descent, the Fisher
   metric, the natural gradient, exponential families, the
   Kullback--Leibler divergence, the Lie derivative and Cartan's formula.
+
+**Recalibration across the series** (December 2026, consistency pass).
+The early volumes were calibrated with a three-quarters threshold for 3
+stars, and the corpus has grown since; the series rule is now that a
+result named in at least half of the texts of its domain gets 3 stars
+unless the book gives a reason. Rerunning `tools/standard_terms.py` on
+all nine volumes:
+
+- Complex Analysis, raised from 2 to 3 (50--94%): domains, isolated
+  zeros and their order, the complex exponential, term-by-term
+  differentiation of power series, simply connected domains, the Riemann
+  sphere, small arcs and principal values, homotopy, continuation along a
+  path, Morera, the continuation of the zeta function, the
+  Cauchy--Riemann equations, the $n$-th roots of unity, Riemann surfaces,
+  Cauchy's estimates and infinite products. The sufficiency of the
+  Cauchy--Riemann equations rises from 1 to 2, next to the necessity.
+- Measure Theory, raised from 2 to 3: Lusin (73%) and bounded variation
+  (60%). The zero--one law keeps 2: only two graduate probability texts
+  of the corpus are in its domain.
+- Topology, raised from 2 to 3: local compactness (74%) and Hölder and
+  Minkowski (62%). The limit superior and inferior (66%) keep 2: they are
+  background from Real Analysis, where they have 3 stars.
+- Differential Geometry, raised from 2 to 3: isometries of surfaces
+  (79%), the Lie derivative (53%), the osculating circle, normal
+  curvature and Meusnier, and the Christoffel symbols of a surface (50%).
+  Whitney's embedding theorem (71%) keeps 2, as it is quoted without
+  proof.
+- Real Analysis, Linear Algebra, Advanced Calculus, Functional Analysis
+  and Distribution Theory have no result at 50% or more below 3 stars.
+  Advanced Calculus has the highest share of 3-star results (84%) because
+  most of its topics are named in more than half of the texts of their
+  domain, and its rare 3-star results are the ones listed above as kept
+  for the book's use.
