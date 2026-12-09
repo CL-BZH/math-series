@@ -24,10 +24,22 @@ This repository holds:
 
 Each book publishes its own Essentials volume
 (`<Title>_Essentials.pdf`) in its rolling `latest` release, built from
-`book/essentials.tex`. Published so far:
+`book/essentials.tex`. Published so far, all drafted (the state of each
+book and volume is in [`ROADMAP.md`](ROADMAP.md)):
 
-- [Measure Theory: Essentials](https://github.com/CL-BZH/measure-theory/releases/download/latest/Measure_Theory_Essentials.pdf)
-  (pilot, drafted)
+1. [Real Analysis: Essentials](https://github.com/CL-BZH/real-analysis/releases/download/latest/Real_Analysis_Essentials.pdf)
+2. [Linear and Multilinear Algebra: Essentials](https://github.com/CL-BZH/linear-algebra/releases/download/latest/Linear_Algebra_Essentials.pdf)
+3. [Topology: Essentials](https://github.com/CL-BZH/topology/releases/download/latest/Topology_Essentials.pdf)
+4. [Advanced Calculus for Machine Learning: Essentials](https://github.com/CL-BZH/advanced-calculus-for-ml/releases/download/latest/Advanced_Calculus_for_Machine_Learning_Essentials.pdf)
+5. [Measure Theory: Essentials](https://github.com/CL-BZH/measure-theory/releases/download/latest/Measure_Theory_Essentials.pdf) (the pilot)
+6. [Complex Analysis: Essentials](https://github.com/CL-BZH/complex-analysis/releases/download/latest/Complex_Analysis_Essentials.pdf)
+7. [Functional Analysis: Essentials](https://github.com/CL-BZH/functional-analysis/releases/download/latest/Functional_Analysis_Essentials.pdf)
+8. [Distribution Theory: Essentials](https://github.com/CL-BZH/distribution-theory/releases/download/latest/Distribution_Theory_Essentials.pdf)
+9. [Differential Geometry: Essentials](https://github.com/CL-BZH/differential-geometry/releases/download/latest/Differential_Geometry_Essentials.pdf)
+
+The Essentials of *Probability for Machine Learning* (book 10) are not
+started yet. The all-in-one volume, which binds the nine, is published
+as [Essentials_All_in_One.pdf](https://github.com/CL-BZH/math-series/releases/download/latest/Essentials_All_in_One.pdf).
 
 ## Building the all-in-one volume
 
