@@ -19,6 +19,7 @@ by the author).
 | 7 | Functional Analysis | [functional-analysis](https://github.com/CL-BZH/functional-analysis) | Topology, Measure Theory | drafted, independently checked | drafted |
 | 8 | Distribution Theory | [distribution-theory](https://github.com/CL-BZH/distribution-theory) | Measure Theory | drafted | drafted |
 | 9 | Differential Geometry | [differential-geometry](https://github.com/CL-BZH/differential-geometry) | Topology, Linear Algebra (analysis in R^n from Advanced Calculus and Measure Theory) | drafted | drafted |
+| 10 | Probability for Machine Learning | [probability](https://github.com/CL-BZH/probability) | Measure Theory (Ch. 13–17), Linear Algebra, Advanced Calculus, Functional Analysis (kernels) | in progress | not started |
 
 ```mermaid
 graph LR
@@ -36,9 +37,15 @@ graph LR
   LA --> DG
   ACML -.-> DG
   MT -.-> DG
+  MT --> PR[Probability for ML]
+  LA --> PR
+  ACML --> PR
+  FA -.-> PR
 ```
 
-Dashed arrows: only a few analysis results, quoted in an appendix.
+Dashed arrows: only a few results are used (for Differential Geometry,
+analysis results quoted in an appendix; for Probability, reproducing
+kernels in the Gaussian process chapter).
 
 ## Next
 
@@ -58,4 +65,5 @@ Dashed arrows: only a few analysis results, quoted in an appendix.
   motion, Ito calculus, SDEs and Fokker--Planck, Kalman and particle
   filters, diffusion models). Repository CL-BZH/probability set up from
   the series layout (Dec 2026); Chapter 1 (Random Vectors) drafted, the
-  other chapters planned. Not yet in the all-in-one volume.
+  other chapters planned. Listed in the all-in-one volume, which shows a
+  placeholder until its Essentials exist.
