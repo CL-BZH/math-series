@@ -47,4 +47,13 @@ Dashed arrows: only a few analysis results, quoted in an appendix.
 - Essentials: consistency pass done (Dec 2026): every box states its
   setting, a method box in every chapter where the book has a procedure,
   proof boxes in all nine volumes.
-- Books: probability is the candidate for the next book.
+- Books: probability is the next book (scope approved Dec 2026), working
+  title *Probability for Machine Learning*, starting where Measure Theory
+  Ch. 13--17 stop. Five parts, about 18 chapters: Gaussian structure
+  (Gaussian vectors, Gaussian processes); concentration (Chernoff,
+  Hoeffding, Bernstein, martingale bounds, high dimension, generalisation
+  bounds); information (entropy, KL, mutual information, maximum entropy,
+  variational inference); Markov chains and Monte Carlo (ergodic theorem,
+  mixing, importance sampling, MCMC, Langevin); continuous time (Brownian
+  motion, Ito calculus, SDEs and Fokker--Planck, Kalman and particle
+  filters, diffusion models). Waiting for the repo and the source books.
