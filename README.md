@@ -31,7 +31,7 @@ book and volume is in [`ROADMAP.md`](ROADMAP.md)):
 2. [Linear and Multilinear Algebra: Essentials](https://github.com/CL-BZH/linear-algebra/releases/download/latest/Linear_Algebra_Essentials.pdf)
 3. [Topology: Essentials](https://github.com/CL-BZH/topology/releases/download/latest/Topology_Essentials.pdf)
 4. [Advanced Calculus for Machine Learning: Essentials](https://github.com/CL-BZH/advanced-calculus-for-ml/releases/download/latest/Advanced_Calculus_for_Machine_Learning_Essentials.pdf)
-5. [Measure Theory: Essentials](https://github.com/CL-BZH/measure-theory/releases/download/latest/Measure_Theory_Essentials.pdf) (the pilot)
+5. [Measure Theory: Essentials](https://github.com/CL-BZH/measure-theory/releases/download/latest/Measure_Theory_Essentials.pdf)
 6. [Complex Analysis: Essentials](https://github.com/CL-BZH/complex-analysis/releases/download/latest/Complex_Analysis_Essentials.pdf)
 7. [Functional Analysis: Essentials](https://github.com/CL-BZH/functional-analysis/releases/download/latest/Functional_Analysis_Essentials.pdf)
 8. [Distribution Theory: Essentials](https://github.com/CL-BZH/distribution-theory/releases/download/latest/Distribution_Theory_Essentials.pdf)
