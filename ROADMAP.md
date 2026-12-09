@@ -56,4 +56,6 @@ Dashed arrows: only a few analysis results, quoted in an appendix.
   variational inference); Markov chains and Monte Carlo (ergodic theorem,
   mixing, importance sampling, MCMC, Langevin); continuous time (Brownian
   motion, Ito calculus, SDEs and Fokker--Planck, Kalman and particle
-  filters, diffusion models). Waiting for the repo and the source books.
+  filters, diffusion models). Repository CL-BZH/probability set up from
+  the series layout (Dec 2026); Chapter 1 (Random Vectors) drafted, the
+  other chapters planned. Not yet in the all-in-one volume.
