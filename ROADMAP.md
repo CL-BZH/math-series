@@ -44,4 +44,7 @@ Dashed arrows: only a few analysis results, quoted in an appendix.
 
 - Essentials: all nine books have drafted and calibrated Essentials
   (Advanced Calculus last, replacing its cheat sheets).
+- Essentials: consistency pass done (Dec 2026): every box states its
+  setting, a method box in every chapter where the book has a procedure,
+  proof boxes in all nine volumes.
 - Books: probability is the candidate for the next book.
