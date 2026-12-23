@@ -10,10 +10,10 @@ by the author).
 
 | # | Book | Repository | Builds on | Book | Essentials |
 |---|------|------------|-----------|------|------------|
-| 1 | Real Analysis | [real-analysis](https://github.com/CL-BZH/real-analysis) | school algebra and sets | in progress | drafted |
-| 2 | Linear and Multilinear Algebra | [linear-algebra](https://github.com/CL-BZH/linear-algebra) | Real Analysis | in progress | drafted |
+| 1 | Real Analysis | [real-analysis](https://github.com/CL-BZH/real-analysis) | school algebra and sets | drafted | drafted |
+| 2 | Linear and Multilinear Algebra | [linear-algebra](https://github.com/CL-BZH/linear-algebra) | Real Analysis | drafted | drafted |
 | 3 | Topology | [topology](https://github.com/CL-BZH/topology) | Real Analysis | drafted | drafted |
-| 4 | Advanced Calculus for Machine Learning | [advanced-calculus-for-ml](https://github.com/CL-BZH/advanced-calculus-for-ml) | Real Analysis, Linear Algebra | in progress | drafted |
+| 4 | Advanced Calculus for Machine Learning | [advanced-calculus-for-ml](https://github.com/CL-BZH/advanced-calculus-for-ml) | Real Analysis, Linear Algebra | drafted | drafted |
 | 5 | Measure Theory | [measure-theory](https://github.com/CL-BZH/measure-theory) | Real Analysis | drafted | drafted |
 | 6 | Complex Analysis | [complex-analysis](https://github.com/CL-BZH/complex-analysis) | Topology, Measure Theory | drafted | drafted |
 | 7 | Functional Analysis | [functional-analysis](https://github.com/CL-BZH/functional-analysis) | Topology, Measure Theory | drafted, independently checked | drafted |
@@ -54,17 +54,14 @@ kernels in the Gaussian process chapter).
 - Essentials: consistency pass done (Dec 2026): every box states its
   setting, a method box in every chapter where the book has a procedure,
   proof boxes in all volumes.
-- Books: probability is the next book (scope approved Dec 2026), working
-  title *Probability for Machine Learning*, starting where Measure Theory
-  Ch. 13--17 stop. Five parts, about 18 chapters: Gaussian structure
-  (Gaussian vectors, Gaussian processes); concentration (Chernoff,
-  Hoeffding, Bernstein, martingale bounds, high dimension, generalisation
-  bounds); information (entropy, KL, mutual information, maximum entropy,
-  variational inference); Markov chains and Monte Carlo (ergodic theorem,
-  mixing, importance sampling, MCMC, Langevin); continuous time (Brownian
-  motion, Ito calculus, SDEs and Fokker--Planck, Kalman and particle
-  filters, diffusion models). Repository CL-BZH/probability set up from
-  the series layout (Dec 2026); all 18 chapters drafted, with exercises,
-  solutions and data-driven figures; reviewed (six independent
-  reviewers), and its Essentials drafted, calibrated and published
-  (Dec 2026), in the all-in-one volume with the other nine.
+- Books: *Probability for Machine Learning* written (Dec 2026): 18
+  chapters from Gaussian structure to diffusion models, with exercises,
+  solutions and data-driven figures; Essentials in the all-in-one volume
+  with the other nine.
+- Reader's pass done on all ten books (Dec 2026): every chapter read as
+  a first-time reader (compressed steps written out, contrasts and
+  counterexamples added in unnumbered boxes so that results keep their
+  numbers, figures on the page of their text, citations by title and
+  page), each Essentials volume checked against its book, and
+  every cross-book citation checked.
+- Books: a convex optimisation book is next.
