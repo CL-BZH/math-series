@@ -10,13 +10,13 @@ the book.
 This repository holds:
 
 - [`ROADMAP.md`](ROADMAP.md): the books of the series, what each builds
-  on, the reading order and the status of each book and of its Essentials;
+  on, and the reading order;
 - `allinone/`: the all-in-one volume, which binds the published Essentials
   volumes of all the books after a map of the series;
 - `template/`: the LaTeX layout shared by all Essentials volumes, and the
   writing rules;
-- [`SOURCES.md`](SOURCES.md): the reference texts used to calibrate the
-  stars, by book of the series;
+- [`SOURCES.md`](SOURCES.md): the reference texts behind the stars, by
+  book of the series;
 - `tools/`: `citations.py`, which proposes star ratings from how often each
   result is cited in a book and its solutions, `standard_terms.py`, which
   counts how many reference texts name each standard result, and
@@ -24,8 +24,7 @@ This repository holds:
 
 Each book publishes its own Essentials volume
 (`<Title>_Essentials.pdf`) in its rolling `latest` release, built from
-`book/essentials.tex`. Published so far, all drafted (the state of each
-book and volume is in [`ROADMAP.md`](ROADMAP.md)):
+`book/essentials.tex`. Published volumes:
 
 1. [Real Analysis: Essentials](https://github.com/CL-BZH/real-analysis/releases/download/latest/Real_Analysis_Essentials.pdf)
 2. [Linear and Multilinear Algebra: Essentials](https://github.com/CL-BZH/linear-algebra/releases/download/latest/Linear_Algebra_Essentials.pdf)

@@ -14,12 +14,13 @@
    release.
 4. Propose the stars with `python3 tools/citations.py PATH/TO/BOOK-REPO`
    (build the book first), then adjust them by hand and against the
-   uploaded texts that treat the topic, English and French: write a
+   reference texts that treat the topic, English and French: write a
    `tools/terms/<topic>.py` module (domains with their markers, and one
    bilingual pattern per result) and run `tools/standard_terms.py <topic>
    TEXT_DIRS --essentials PATH`. A result named in most of the texts is
    standard; one named in a few is specialised, unless the book itself
-   builds on it. Record the outcome in `SOURCES.md`.
+   builds on it. The texts are listed in
+   `SOURCES.md`.
 
 ## Rules
 
