@@ -559,3 +559,30 @@ all nine volumes:
   most of its topics are named in more than half of the texts of their
   domain, and its rare 3-star results are the ones listed above as kept
   for the book's use.
+
+**Convex Optimization** (December 2026), with `tools/standard_terms.py
+convex_optimization`: convex analysis (17 texts, 2 of them French), duality
+(10), algorithms (12), learning (10) and optimal transport (1). The core
+texts are Beck, *First-Order Methods in Optimization*; Boyd and
+Vandenberghe, *Convex Optimization*; Bubeck, *Convex Optimization:
+Algorithms and Complexity*; Gallier and Quaintance, volume II; Krantz,
+*Convex Analysis*; Moklyachuk, *Convex Optimization*; Nesterov, *Lectures
+on Convex Optimization*; Peyré and Cuturi, *Computational Optimal
+Transport*; the others are the machine learning and analysis texts of the
+other books that treat the subject.
+
+- Named in at least half of the texts of their domain, 3 stars: gradient
+  descent, KKT, support vector machines, convex hulls, lower complexity
+  bounds, Newton's method, separation, Slater, proximal operators, the
+  central path, subgradients, Jensen, weak and strong duality, the lasso,
+  conjugate functions, stochastic gradients, Farkas; and, raised from 2,
+  linear programs, extreme points, logistic regression and Sinkhorn's
+  algorithm.
+- Kept at 2 although named in more than half of the texts: kernels and the
+  representer theorem, quoted from *Functional Analysis*; minimax and
+  saddle points, which the book derives from duality; backtracking and
+  conjugate gradient, not used by the later chapters. The finiteness of
+  the simplex method (50%) rises from 1 to 2.
+- Kept at 3 for the book's use although named in fewer texts:
+  complementary slackness, conic programs, relative interior,
+  Fenchel--Young, the rate of the subgradient method, ADMM.

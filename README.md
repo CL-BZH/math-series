@@ -37,8 +37,9 @@ book and volume is in [`ROADMAP.md`](ROADMAP.md)):
 8. [Distribution Theory: Essentials](https://github.com/CL-BZH/distribution-theory/releases/download/latest/Distribution_Theory_Essentials.pdf)
 9. [Differential Geometry: Essentials](https://github.com/CL-BZH/differential-geometry/releases/download/latest/Differential_Geometry_Essentials.pdf)
 10. [Probability for Machine Learning: Essentials](https://github.com/CL-BZH/probability/releases/download/latest/Probability_for_Machine_Learning_Essentials.pdf)
+11. [Convex Optimization: Essentials](https://github.com/CL-BZH/convex-optimization/releases/download/latest/Convex_Optimization_Essentials.pdf)
 
-The all-in-one volume, which binds the ten, is published as [Essentials_All_in_One.pdf](https://github.com/CL-BZH/math-series/releases/download/latest/Essentials_All_in_One.pdf).
+The all-in-one volume, which binds the eleven, is published as [Essentials_All_in_One.pdf](https://github.com/CL-BZH/math-series/releases/download/latest/Essentials_All_in_One.pdf).
 
 ## Building the all-in-one volume
 

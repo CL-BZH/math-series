@@ -20,6 +20,7 @@ by the author).
 | 8 | Distribution Theory | [distribution-theory](https://github.com/CL-BZH/distribution-theory) | Measure Theory | drafted | drafted |
 | 9 | Differential Geometry | [differential-geometry](https://github.com/CL-BZH/differential-geometry) | Topology, Linear Algebra (analysis in R^n from Advanced Calculus and Measure Theory) | drafted | drafted |
 | 10 | Probability for Machine Learning | [probability](https://github.com/CL-BZH/probability) | Measure Theory (Ch. 13–17), Linear Algebra, Advanced Calculus, Functional Analysis (kernels) | drafted | drafted |
+| 11 | Convex Optimization | [convex-optimization](https://github.com/CL-BZH/convex-optimization) | Linear Algebra, Topology, Advanced Calculus (projection, gradient descent, KKT), Measure Theory (conditional expectation, one chapter), Functional Analysis (kernels) | drafted, independently checked | drafted |
 
 ```mermaid
 graph LR
@@ -41,27 +42,39 @@ graph LR
   LA --> PR
   ACML --> PR
   FA -.-> PR
+  LA --> CO[Convex Optimization]
+  TOP --> CO
+  ACML --> CO
+  MT -.-> CO
+  FA -.-> CO
+  PR -.-> CO
 ```
 
 Dashed arrows: only a few results are used (for Differential Geometry,
 analysis results quoted in an appendix; for Probability, reproducing
-kernels in the Gaussian process chapter).
+kernels in the Gaussian process chapter; for Convex Optimization,
+conditional expectation, kernels and the distance W1 in its last part).
 
 ## Next
 
-- Essentials: all ten books have drafted and calibrated Essentials
-  (Advanced Calculus replacing its cheat sheets, Probability last).
+- Essentials: all eleven books have drafted and calibrated Essentials
+  (Advanced Calculus replacing its cheat sheets, Convex Optimization
+  last).
 - Essentials: consistency pass done (Dec 2026): every box states its
   setting, a method box in every chapter where the book has a procedure,
   proof boxes in all volumes.
 - Books: *Probability for Machine Learning* written (Dec 2026): 18
   chapters from Gaussian structure to diffusion models, with exercises,
   solutions and data-driven figures; Essentials in the all-in-one volume
-  with the other nine.
+  with the others.
 - Reader's pass done on all ten books (Dec 2026): every chapter read as
   a first-time reader (compressed steps written out, contrasts and
   counterexamples added in unnumbered boxes so that results keep their
   numbers, figures on the page of their text, citations by title and
   page), each Essentials volume checked against its book, and
   every cross-book citation checked.
-- Books: a convex optimisation book is next.
+- Books: *Convex Optimization* written (Dec 2026): 16 chapters (convex
+  sets and functions, duality, algorithms with their rates and lower
+  bounds, machine learning models and optimal transport), with exercises,
+  solutions, data-driven figures and Essentials. Each chapter reviewed
+  independently, then the whole book read in order.
