@@ -77,4 +77,5 @@ conditional expectation, kernels and the distance W1 in its last part).
   sets and functions, duality, algorithms with their rates and lower
   bounds, machine learning models and optimal transport), with exercises,
   solutions, data-driven figures and Essentials. Each chapter reviewed
-  independently, then the whole book read in order.
+  independently, then the whole book read in order; every box of the
+  Essentials read against the book.
