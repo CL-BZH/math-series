@@ -42,3 +42,12 @@
 - Stars: 3 core (statement by heart, and the proof idea if a box gives
   it), 2 working knowledge, 1 recognise, 0 reference.
 - Nothing that is not in the book, and nothing copied from textbooks.
+
+## The companion books
+
+`series.tex` holds the titles of the books of the series as links to their
+PDF files (`\topobook{}`, `\linalgbook{}`, ...) and the addresses of the
+repositories. It is the same file in every book, in `tex/` (or
+`book/preamble/`). Each book has a page "The companion books"
+(`book/frontmatter/companions.tex`), to which every prerequisites box
+points. A new book of the series is added here first.
