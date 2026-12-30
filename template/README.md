@@ -33,14 +33,16 @@
   knowing, a few sentences), `essmethod[stars]{what it does}` (numbered
   `steps`); then one `esspitfall` and one `essexercises` box per chapter.
 - Every box is readable on its own, in full sentences: it states its
-  setting and all its hypotheses (or refers to the setting of another box
-  with `\bk`). The book reference in the corner is a pointer, never a
-  prerequisite. A proof box opens with its setting, or with "The setting
-  is that of `\bk{label}`." for the result it proves.
+  setting and all its hypotheses. The book reference in the corner is a
+  pointer, never a prerequisite. A proof box states its setting too, and
+  follows the steps of the proof in the book.
+- A box is not packed: one idea per paragraph, each step of a proof in a
+  paragraph of its own, conditions as a list, the main formula displayed.
 - A pitfall gives the counterexample itself; an exercise line says what
   the exercise shows.
 - Stars: 3 core (statement by heart, and the proof idea if a box gives
-  it), 2 working knowledge, 1 recognise, 0 reference.
+  it; at most about a quarter of the boxes), 2 working knowledge,
+  1 recognise, 0 reference.
 - Nothing that is not in the book, and nothing copied from textbooks.
 
 ## The companion books
