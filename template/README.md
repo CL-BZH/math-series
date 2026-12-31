@@ -42,7 +42,7 @@
   the exercise shows.
 - Stars: 3 core (statement by heart, and the proof idea if a box gives
   it; at most about a quarter of the boxes), 2 working knowledge,
-  1 recognise, 0 reference.
+  1 recognize, 0 reference.
 - Nothing that is not in the book, and nothing copied from textbooks.
 
 ## The companion books
